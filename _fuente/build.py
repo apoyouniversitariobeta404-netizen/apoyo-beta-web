@@ -80,6 +80,9 @@ def common(lang, strings, services):
     v["version"] = time.strftime("%Y%m%d%H%M")
     v["footer_services"] = "\n".join(
         f'          <li><a href="{svc_url(lang, s)}">{html.escape(s[lang]["name"])}</a></li>' for s in services)
+    v["nav_services_menu"] = "\n".join(
+        f'          <a href="{svc_url(lang, s)}"><span class="ico">{svg(SVC_ICONS[i])}</span>{html.escape(s[lang]["name"])}</a>'
+        for i, s in enumerate(services))
     return v
 
 
@@ -116,7 +119,7 @@ def build_service(lang, strings, services, idx):
         "s_meta_title": esc(t["meta_title"]), "s_meta_desc": esc(t["meta_desc"]),
         "s_url": url, "s_url_es": SITE + svc_url("es", s), "s_url_en": SITE + svc_url("en", s),
         "s_name": html.escape(t["name"]), "s_h1": html.escape(t["h1"]), "s_lead": html.escape(t["lead"]),
-        "s_img": s["img"], "s_img_alt": esc(t["img_alt"]),
+        "s_img": s["img"], "s_video": s["video"], "s_img_alt": esc(t["img_alt"]),
         "s_wa": __import__("urllib.parse").parse.quote(t["wa"]),
         # el botón de idioma lleva a la misma página en el otro idioma
         "other_home": svc_url(other, s),

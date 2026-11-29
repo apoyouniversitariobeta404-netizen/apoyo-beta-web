@@ -32,6 +32,23 @@
     });
   }
 
+  /* Menú de servicios: clic para abrir/cerrar (y en celular) */
+  var drop = document.querySelector(".nav-drop");
+  if (drop) {
+    var dropBtn = drop.querySelector(".nav-drop-btn");
+    dropBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = drop.classList.toggle("open");
+      dropBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("click", function (e) {
+      if (!drop.contains(e.target)) { drop.classList.remove("open"); dropBtn.setAttribute("aria-expanded", "false"); }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { drop.classList.remove("open"); dropBtn.setAttribute("aria-expanded", "false"); dropBtn.blur(); }
+    });
+  }
+
   /* Recuerda el idioma elegido */
   document.querySelectorAll("[data-set-lang]").forEach(function (a) {
     a.addEventListener("click", function () {
@@ -51,6 +68,54 @@
   } else {
     items.forEach(function (el) { el.classList.add("in"); });
   }
+
+  /* Videos que se reproducen solos al entrar (en silencio, en bucle).
+     Se cargan solo cuando están a la vista y se pausan al salir.
+     Si la persona pidió menos movimiento o ahorro de datos, queda la imagen fija. */
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var saveData = navigator.connection && navigator.connection.saveData;
+  var vids = document.querySelectorAll("video[data-auto]");
+  function loadVideo(v) {
+    if (v.dataset.loaded) return;
+    v.querySelectorAll("source[data-src]").forEach(function (s) { s.src = s.getAttribute("data-src"); });
+    v.load();
+    v.dataset.loaded = "1";
+  }
+  vids.forEach(function (v) {
+    v.muted = true;
+    v.addEventListener("playing", function () { v.classList.add("is-playing"); });
+  });
+  if (!reduce && !saveData && vids.length) {
+    if ("IntersectionObserver" in window) {
+      var vio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting) {
+            loadVideo(v);
+            var p = v.play();
+            if (p && p.catch) p.catch(function () {});
+          } else if (!v.paused) {
+            v.pause();
+          }
+        });
+      }, { threshold: 0.25 });
+      vids.forEach(function (v) { vio.observe(v); });
+    } else {
+      vids.forEach(function (v) { loadVideo(v); v.play(); });
+    }
+  }
+  /* Botón para escuchar el reel con sonido */
+  document.querySelectorAll(".sound-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var v = btn.parentNode.querySelector("video");
+      loadVideo(v);
+      v.muted = false;
+      v.currentTime = 0;
+      v.controls = true;
+      v.play();
+      btn.remove();
+    });
+  });
 
   /* Formulario → WhatsApp: arma el mensaje y abre el chat; no guarda nada */
   var form = document.getElementById("contact-form");

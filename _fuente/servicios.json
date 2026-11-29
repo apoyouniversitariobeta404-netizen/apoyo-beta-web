@@ -124,7 +124,8 @@
       ],
       "wa": "Hi, Apoyo Beta. I'd like information about Meta and Google ads for my business.",
       "card": "Facebook, Instagram and Google campaigns built to start conversations, with clear messages and no miracle promises."
-    }
+    },
+    "video": "v-anuncios"
   },
   {
     "img": "s-contenido",
@@ -251,7 +252,8 @@
       ],
       "wa": "Hi, Apoyo Beta. I'd like information about AI social media content.",
       "card": "Reels, carousels, images, voice and music made with AI and reviewed by people. We always disclose AI use."
-    }
+    },
+    "video": "v-contenido"
   },
   {
     "img": "s-web",
@@ -378,7 +380,8 @@
       ],
       "wa": "Hi, Apoyo Beta. I'd like information about an SEO website for my business.",
       "card": "Fast, bilingual SEO websites that answer the basics after you close and lead to WhatsApp."
-    }
+    },
+    "video": "v-web"
   },
   {
     "img": "s-google",
@@ -505,7 +508,8 @@
       ],
       "wa": "Hi, Apoyo Beta. I'd like you to review my Google profile.",
       "card": "An up-to-date Google profile and a simple way to ask for real reviews, so people nearby find you."
-    }
+    },
+    "video": "v-google"
   },
   {
     "img": "s-chatbot",
@@ -632,7 +636,8 @@
       ],
       "wa": "Hi, Apoyo Beta. I'd like information about Celeste, the AI WhatsApp chatbot.",
       "card": "Celeste answers on WhatsApp, Instagram or your site 24/7 and passes you what needs your attention."
-    }
+    },
+    "video": "v-chatbot"
   },
   {
     "img": "s-apps",
@@ -759,7 +764,8 @@
       ],
       "wa": "Hi, Apoyo Beta. I'd like a custom app or extension for my business.",
       "card": "We build custom apps and browser extensions for what you do today in Excel, on paper or by hand."
-    }
+    },
+    "video": "v-apps"
   },
   {
     "img": "s-cuentas",
@@ -886,7 +892,8 @@
       ],
       "wa": "Hi, Apoyo Beta. I'd like to organize my numbers and inventory.",
       "card": "Sales, expenses, inventory and customers in order, so you know what you kept and who to write to again."
-    }
+    },
+    "video": "v-cuentas"
   },
   {
     "img": "s-educacion",
@@ -1013,6 +1020,7 @@
       ],
       "wa": "Hi, Apoyo Beta. I'd like to learn how to use AI in my business.",
       "card": "We teach you what an AI agent is and how to put it to work in your business, with everyday examples."
-    }
+    },
+    "video": "v-educacion"
   }
 ]

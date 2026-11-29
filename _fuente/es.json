@@ -30,7 +30,7 @@
   "hero_p2": "Hecho a la medida de tu negocio",
   "hero_p3": "Sin contratos que te amarren",
   "hero_img_alt": "Ilustración en pixel art: un emprendedor trabaja de noche en su tienda, bajo una lámpara, anotando cuentas a mano.",
-  "ai_tag": "Ilustración hecha con IA",
+  "ai_tag": "Hecho con IA",
   "bubble1_who": "Cliente · 11:42 p. m.",
   "bubble1": "Hola, ¿mañana abren? ¿Cuánto cuesta?",
   "bubble2_who": "Celeste, asistente con IA",
@@ -184,5 +184,6 @@
   "svc_cta_p": "Cuéntanos qué necesitas por WhatsApp. Antes de empezar te mandamos una propuesta clara, por escrito.",
   "svc_cta_btn": "Escríbenos por WhatsApp",
   "svc_cta_form": "Prefiero llenar el formulario",
-  "svc_other_h": "Otros servicios"
+  "svc_other_h": "Otros servicios",
+  "sound_on": "Activar sonido"
 }

@@ -30,7 +30,7 @@
   "hero_p2": "Tailored to your business",
   "hero_p3": "No contracts that tie you down",
   "hero_img_alt": "Pixel art illustration: an entrepreneur works late in his shop under a lamp, writing down numbers by hand.",
-  "ai_tag": "AI-made illustration",
+  "ai_tag": "Made with AI",
   "bubble1_who": "Customer · 11:42 p.m.",
   "bubble1": "Hi, are you open tomorrow? How much is it?",
   "bubble2_who": "Celeste, AI assistant",
@@ -184,5 +184,6 @@
   "svc_cta_p": "Tell us what you need on WhatsApp. Before we start, we send you a clear, written proposal.",
   "svc_cta_btn": "Message us on WhatsApp",
   "svc_cta_form": "I'd rather fill out the form",
-  "svc_other_h": "Other services"
+  "svc_other_h": "Other services",
+  "sound_on": "Turn sound on"
 }
