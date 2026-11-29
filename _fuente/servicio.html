@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="{{html_lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js")</script>
+<title>{{s_meta_title}}</title>
+<meta name="description" content="{{s_meta_desc}}">
+<link rel="canonical" href="{{s_url}}">
+<link rel="alternate" hreflang="es" href="{{s_url_es}}">
+<link rel="alternate" hreflang="en" href="{{s_url_en}}">
+<link rel="alternate" hreflang="x-default" href="{{s_url_es}}">
+<meta name="theme-color" content="#000B2C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Apoyo Beta">
+<meta property="og:locale" content="{{og_locale}}">
+<meta property="og:title" content="{{s_meta_title}}">
+<meta property="og:description" content="{{s_meta_desc}}">
+<meta property="og:url" content="{{s_url}}">
+<meta property="og:image" content="https://www.apoyobeta.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/brand/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css?v={{version}}">
+<script type="application/ld+json">{{s_jsonld}}</script>
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+{{>encabezado}}
+<main id="main">
+
+<section class="hero hero--svc">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <nav class="crumbs" aria-label="breadcrumb"><a href="{{home}}">{{breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{home}}#servicios">{{nav_services}}</a><span aria-hidden="true">/</span><span aria-current="page">{{s_name}}</span></nav>
+      <span class="eyebrow"><i></i>{{s_name}}</span>
+      <h1>{{s_h1}}</h1>
+      <p class="lead">{{s_lead}}</p>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/573227931667?text={{s_wa}}" target="_blank" rel="noopener">{{ico_wa}}{{svc_cta_btn}}</a>
+        <a class="btn btn-ghost" href="{{home}}#servicios">{{all_services}}</a>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <div class="glow"></div>
+      <div class="frame frame--svc">
+        <img src="/assets/img/{{s_img}}.webp" width="800" height="1200" alt="{{s_img_alt}}" fetchpriority="high">
+        <span class="ai-tag">{{ai_tag}}</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path d="M0 70 C 360 10, 720 120, 1440 30 L1440 110 L0 110 Z" fill="#6CB145"/><path d="M0 86 C 380 30, 760 130, 1440 52 L1440 110 L0 110 Z" fill="#2B60A8"/><path d="M0 98 C 400 60, 800 130, 1440 76 L1440 110 L0 110 Z" fill="#F1F5FA"/></svg>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">{{svc_pains_kicker}}</span>
+      <h2>{{svc_pains_h}}</h2>
+    </div>
+    <div class="svc-pains">
+{{s_pains}}
+    </div>
+  </div>
+</section>
+
+<section class="section bridge">
+  <div class="wrap svc-how">
+    <div>
+      <div class="section-head reveal">
+        <span class="kicker">{{svc_how_kicker}}</span>
+        <h2>{{svc_how_h}}</h2>
+      </div>
+      <ol class="steps">
+{{s_steps}}
+      </ol>
+    </div>
+    <aside class="includes reveal d1">
+      <h3>{{svc_includes_h}}</h3>
+      <ul>
+{{s_includes}}
+      </ul>
+      <p>{{svc_includes_note}}</p>
+    </aside>
+  </div>
+  <div class="wrap">
+    <div class="split reveal" aria-label="{{split_label}}">
+      <div class="ai">
+        <h3>{{split_ai_h}}</h3>
+        <ul>
+{{s_ai}}
+        </ul>
+      </div>
+      <div class="mid"><img src="/assets/img/beta-pixel.webp" width="353" height="683" alt="{{beta_pixel_alt}}" loading="lazy"></div>
+      <div class="you">
+        <h3>{{split_you_h}}</h3>
+        <ul>
+{{s_you}}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="kicker">{{faq_kicker}}</span>
+      <h2>{{svc_faq_h}}</h2>
+    </div>
+    <div class="faq">
+{{s_faqs}}
+    </div>
+
+    <div class="svc-cta reveal">
+      <div>
+        <h2>{{svc_cta_h}}</h2>
+        <p>{{svc_cta_p}}</p>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/573227931667?text={{s_wa}}" target="_blank" rel="noopener">{{ico_wa}}{{svc_cta_btn}}</a>
+        <a class="btn btn-ghost" href="{{home}}#contacto">{{svc_cta_form}}</a>
+      </div>
+      <img src="/assets/img/beta-pixel.webp" width="353" height="683" alt="" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section other-svc" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="reveal">{{svc_other_h}}</h2>
+    <div class="other-grid">
+{{s_others}}
+    </div>
+  </div>
+</section>
+
+</main>
+{{>pie}}
+</body>
+</html>

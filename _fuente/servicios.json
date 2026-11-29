@@ -1,0 +1,1018 @@
+[
+  {
+    "img": "s-anuncios",
+    "es": {
+      "slug": "anuncios-meta-google",
+      "name": "Anuncios en Meta y Google",
+      "meta_title": "Anuncios en Facebook, Instagram y Google para negocios latinos | Apoyo Beta",
+      "meta_desc": "Campañas en Meta y Google pensadas para traerte conversaciones reales por WhatsApp, en español y en inglés. Sin promesas de milagros. Agencia de marketing para emprendedores latinos.",
+      "h1": "Anuncios que te traen conversaciones, no solo clics",
+      "lead": "Pagas publicidad en Facebook, Instagram o Google y no sabes si sirvió. Armamos campañas pensadas para que la gente correcta te escriba, y te explicamos qué está pasando con tu plata.",
+      "img_alt": "Ilustración tipo cómic: una emprendedora muestra la foto de un producto, lista para anunciarlo.",
+      "pains": [
+        "Pones plata en anuncios y no sabes si alguien te escribió por eso.",
+        "Te llegan «me gusta», pero no clientes.",
+        "No sabes si anunciar en español, en inglés o en los dos."
+      ],
+      "steps": [
+        [
+          "Entendemos qué vendes y a quién",
+          "Tu servicio, tu zona, tus clientes y el idioma en que te escriben. Con eso decidimos dónde anunciar."
+        ],
+        [
+          "Armamos la campaña",
+          "Mensajes claros, imágenes y videos, y el botón para que te escriban por WhatsApp o te llamen."
+        ],
+        [
+          "Medimos y te explicamos",
+          "Revisamos qué anuncios generan conversaciones y te lo contamos en palabras simples, sin informes enredados."
+        ]
+      ],
+      "includes": [
+        "Campañas en Facebook e Instagram (Meta)",
+        "Campañas en Google",
+        "Anuncios en español, en inglés o en los dos",
+        "Textos, imágenes y videos para los anuncios",
+        "Anuncios que llevan a WhatsApp o a tu página",
+        "Gestión mensual de anuncios"
+      ],
+      "ai": [
+        "Propone versiones de textos e imágenes",
+        "Ordena los resultados de cada anuncio",
+        "Prepara el resumen para que lo leas rápido"
+      ],
+      "you": [
+        "Cuánto quieres invertir",
+        "Qué ofertas y precios se anuncian",
+        "Cuándo pausar o seguir"
+      ],
+      "faqs": [
+        [
+          "¿Me garantizan ventas?",
+          "No. Nadie honesto puede garantizar ventas con anuncios. Lo que sí hacemos es armar campañas con mensajes claros, medir qué funciona y ajustar con tu aprobación."
+        ],
+        [
+          "¿Cuánto tengo que invertir en anuncios?",
+          "Depende de tu negocio y tu zona. Antes de empezar te mandamos una propuesta por escrito con lo que recomendamos y por qué; tú decides."
+        ],
+        [
+          "¿Pueden anunciar para clientes que hablan inglés?",
+          "Sí. Preparamos anuncios en español, en inglés o en los dos, según quién te compra."
+        ]
+      ],
+      "wa": "Hola, Apoyo Beta. Quiero información sobre anuncios en Meta y Google para mi negocio.",
+      "card": "Campañas en Facebook, Instagram y Google pensadas para traerte conversaciones, con mensajes claros y sin prometer milagros."
+    },
+    "en": {
+      "slug": "meta-google-ads",
+      "name": "Meta & Google ads",
+      "meta_title": "Facebook, Instagram & Google ads for Latino businesses | Apoyo Beta",
+      "meta_desc": "Meta and Google campaigns built to bring you real WhatsApp conversations, in English and Spanish. No miracle promises. A marketing agency for Latino entrepreneurs.",
+      "h1": "Ads that bring you conversations, not just clicks",
+      "lead": "You pay for ads on Facebook, Instagram or Google and don't know if they worked. We build campaigns designed so the right people message you, and we explain what's happening with your money.",
+      "img_alt": "Comic-style illustration: a business owner shows a product photo, ready to advertise it.",
+      "pains": [
+        "You spend money on ads and don't know if anyone messaged you because of them.",
+        "You get likes, but not customers.",
+        "You're not sure whether to advertise in English, Spanish or both."
+      ],
+      "steps": [
+        [
+          "We learn what you sell and to whom",
+          "Your service, your area, your customers and the language they write in. That tells us where to advertise."
+        ],
+        [
+          "We build the campaign",
+          "Clear messages, images and videos, plus the button so people message you on WhatsApp or call you."
+        ],
+        [
+          "We measure and explain",
+          "We check which ads start conversations and tell you in plain words, no confusing reports."
+        ]
+      ],
+      "includes": [
+        "Facebook & Instagram (Meta) campaigns",
+        "Google campaigns",
+        "Ads in English, Spanish or both",
+        "Copy, images and videos for your ads",
+        "Ads that lead to WhatsApp or your website",
+        "Monthly ad management"
+      ],
+      "ai": [
+        "Suggests versions of copy and images",
+        "Organizes each ad's results",
+        "Prepares a summary you can read fast"
+      ],
+      "you": [
+        "How much you want to invest",
+        "Which offers and prices get advertised",
+        "When to pause or keep going"
+      ],
+      "faqs": [
+        [
+          "Do you guarantee sales?",
+          "No. No honest agency can guarantee sales from ads. What we do is build campaigns with clear messages, measure what works and adjust with your approval."
+        ],
+        [
+          "How much do I need to spend on ads?",
+          "It depends on your business and your area. Before we start, we send you a written proposal with what we recommend and why; you decide."
+        ],
+        [
+          "Can you advertise to English-speaking customers?",
+          "Yes. We prepare ads in English, Spanish or both, depending on who buys from you."
+        ]
+      ],
+      "wa": "Hi, Apoyo Beta. I'd like information about Meta and Google ads for my business.",
+      "card": "Facebook, Instagram and Google campaigns built to start conversations, with clear messages and no miracle promises."
+    }
+  },
+  {
+    "img": "s-contenido",
+    "es": {
+      "slug": "contenido-con-ia",
+      "name": "Contenido y marca con IA",
+      "meta_title": "Contenido para redes sociales con IA: reels, carruseles y publicaciones | Apoyo Beta",
+      "meta_desc": "Guiones, reels, carruseles, imágenes, voz y música hechos con IA y revisados por personas. Contenido que explica tu negocio y conecta con tus clientes. Siempre avisamos qué se hizo con IA.",
+      "h1": "Contenido para tus redes, hecho con IA y con alma",
+      "lead": "Sabes que tienes que publicar, pero no te da el tiempo ni sabes qué decir. Creamos reels, carruseles, publicaciones e historias que cuentan lo que haces, con la IA como herramienta y personas revisando todo.",
+      "img_alt": "Ilustración tipo cómic: una costurera feliz con una tarjeta en la mano, junto a Beta, el agente de Apoyo Beta.",
+      "pains": [
+        "No sabes qué publicar y las redes se quedan quietas semanas.",
+        "Lo que siempre te preguntan nunca se vuelve contenido.",
+        "Lo que publicas no se parece a tu negocio."
+      ],
+      "steps": [
+        [
+          "Buscamos tus temas",
+          "Lo que tus clientes preguntan, lo que te diferencia y lo que necesitan entender antes de comprarte."
+        ],
+        [
+          "Lo producimos",
+          "Guiones, imágenes, videos, voz y música con IA, en el estilo de tu marca. Cada pieza con un solo mensaje claro."
+        ],
+        [
+          "Tú apruebas",
+          "Nada se publica sin tu visto bueno. Te entregamos todo listo para programar."
+        ]
+      ],
+      "includes": [
+        "Reels y videos cortos",
+        "Carruseles y publicaciones",
+        "Historias",
+        "Guiones y textos (copys)",
+        "Imágenes, voz y música con IA",
+        "Infografías"
+      ],
+      "ai": [
+        "Propone ideas y primeros borradores",
+        "Genera imágenes, voz y música",
+        "Adapta una pieza a varios formatos"
+      ],
+      "you": [
+        "Qué se publica y qué no",
+        "Cómo suena tu marca",
+        "Las ofertas y los precios"
+      ],
+      "faqs": [
+        [
+          "¿Se nota que es hecho con IA?",
+          "Lo avisamos siempre. Usamos la IA para producir, pero las ideas, la revisión y el criterio son de personas."
+        ],
+        [
+          "¿Tengo que salir en cámara?",
+          "No es obligatorio. Podemos hacer contenido 100 % con ilustraciones y voz, o usar tu voz y tus grabaciones si quieres."
+        ],
+        [
+          "¿Ustedes publican por mí?",
+          "Te entregamos el contenido listo para programar. Si necesitas que lo programemos, lo conversamos en la propuesta."
+        ]
+      ],
+      "wa": "Hola, Apoyo Beta. Quiero información sobre contenido para redes con IA.",
+      "card": "Reels, carruseles, imágenes, voz y música hechos con IA y revisados por personas. Siempre avisamos qué se hizo con IA."
+    },
+    "en": {
+      "slug": "ai-content",
+      "name": "Content & brand with AI",
+      "meta_title": "AI-made social media content: reels, carousels and posts | Apoyo Beta",
+      "meta_desc": "Scripts, reels, carousels, images, voice and music made with AI and reviewed by people. Content that explains your business and connects with customers. We always disclose AI use.",
+      "h1": "Social content made with AI, and with heart",
+      "lead": "You know you need to post, but there's no time and you don't know what to say. We create reels, carousels, posts and stories that tell what you do, with AI as a tool and people reviewing everything.",
+      "img_alt": "Comic-style illustration: a happy seamstress holds a card next to Beta, Apoyo Beta's agent.",
+      "pains": [
+        "You don't know what to post, so your social media sits still for weeks.",
+        "The questions customers always ask never become content.",
+        "What you post doesn't feel like your business."
+      ],
+      "steps": [
+        [
+          "We find your topics",
+          "What customers ask, what makes you different and what they need to understand before buying."
+        ],
+        [
+          "We produce it",
+          "Scripts, images, videos, voice and music with AI, in your brand's style. One clear message per piece."
+        ],
+        [
+          "You approve",
+          "Nothing gets posted without your OK. We deliver everything ready to schedule."
+        ]
+      ],
+      "includes": [
+        "Reels and short videos",
+        "Carousels and posts",
+        "Stories",
+        "Scripts and captions",
+        "AI images, voice and music",
+        "Infographics"
+      ],
+      "ai": [
+        "Suggests ideas and first drafts",
+        "Generates images, voice and music",
+        "Adapts one piece to several formats"
+      ],
+      "you": [
+        "What gets posted and what doesn't",
+        "How your brand sounds",
+        "Offers and prices"
+      ],
+      "faqs": [
+        [
+          "Can people tell it's made with AI?",
+          "We always disclose it. We use AI to produce, but the ideas, the review and the judgment come from people."
+        ],
+        [
+          "Do I have to be on camera?",
+          "No. We can make content entirely with illustrations and voice, or use your voice and recordings if you'd like."
+        ],
+        [
+          "Do you post for me?",
+          "We deliver content ready to schedule. If you need us to schedule it, we cover that in the proposal."
+        ]
+      ],
+      "wa": "Hi, Apoyo Beta. I'd like information about AI social media content.",
+      "card": "Reels, carousels, images, voice and music made with AI and reviewed by people. We always disclose AI use."
+    }
+  },
+  {
+    "img": "s-web",
+    "es": {
+      "slug": "paginas-web-seo",
+      "name": "Páginas web con SEO",
+      "meta_title": "Páginas web con SEO para negocios latinos, en español e inglés | Apoyo Beta",
+      "meta_desc": "Diseñamos páginas web rápidas, con SEO y en español e inglés, que responden lo básico aunque hayas cerrado y llevan a tus clientes a WhatsApp. Agencia de marketing para emprendedores latinos.",
+      "h1": "Una página que trabaja aunque tú hayas cerrado",
+      "lead": "Cuando alguien te busca de noche, tu página puede contarle tus horarios, tus servicios y cómo escribirte. La diseñamos rápida, clara, bilingüe y pensada para que Google la entienda.",
+      "img_alt": "Ilustración: un hombre cierra la reja de su local al atardecer mientras su página sigue atendiendo.",
+      "pains": [
+        "No tienes página, o la que tienes nadie la encuentra.",
+        "Te preguntan lo mismo que podría estar escrito en tu web.",
+        "Tus clientes hablan inglés y español, y tu página solo uno."
+      ],
+      "steps": [
+        [
+          "Ordenamos lo que ofreces",
+          "Servicios, horarios, zona, preguntas frecuentes y cómo contactarte."
+        ],
+        [
+          "Diseñamos y escribimos",
+          "Una página rápida, que se ve bien en el celular, con textos que se entienden y SEO para que Google sepa qué haces."
+        ],
+        [
+          "La conectamos",
+          "Botón de WhatsApp, formulario y, si lo quieres, Celeste respondiendo lo básico las 24 horas."
+        ]
+      ],
+      "includes": [
+        "Diseño de página web",
+        "Versión en español y en inglés",
+        "SEO y posicionamiento local",
+        "Botón y formulario a WhatsApp",
+        "Páginas con pedidos o solicitud de cotización",
+        "Opción de chatbot con IA (Celeste)"
+      ],
+      "ai": [
+        "Ayuda a escribir los primeros textos",
+        "Responde lo básico con Celeste",
+        "Te avisa de los mensajes que llegan"
+      ],
+      "you": [
+        "Qué servicios y precios se muestran",
+        "Cómo se ve tu marca",
+        "Qué preguntas pasan directo a ti"
+      ],
+      "faqs": [
+        [
+          "¿Mi página va a salir primera en Google?",
+          "No prometemos posiciones. Hacemos el trabajo que ayuda a que Google te entienda —SEO, textos claros, velocidad y perfil de Google— y lo medimos contigo."
+        ],
+        [
+          "¿Puedo tener mi página en inglés y en español?",
+          "Sí. Es lo que recomendamos si tus clientes hablan los dos idiomas."
+        ],
+        [
+          "¿Puedo recibir pedidos por la página?",
+          "Sí. Hacemos páginas con pedidos por WhatsApp o con solicitud de pedido o cotización."
+        ]
+      ],
+      "wa": "Hola, Apoyo Beta. Quiero información sobre una página web con SEO para mi negocio.",
+      "card": "Páginas rápidas, bilingües y con SEO que responden lo básico aunque hayas cerrado y llevan a WhatsApp."
+    },
+    "en": {
+      "slug": "websites-seo",
+      "name": "Websites with SEO",
+      "meta_title": "SEO websites for Latino businesses, in English and Spanish | Apoyo Beta",
+      "meta_desc": "We design fast, bilingual websites with SEO that answer the basics even after you close and send customers to WhatsApp. A marketing agency for Latino entrepreneurs.",
+      "h1": "A website that keeps working after you close",
+      "lead": "When someone looks you up at night, your website can tell them your hours, your services and how to reach you. We design it fast, clear, bilingual and built for Google to understand.",
+      "img_alt": "Illustration: a man closes his shop's gate at sunset while his website keeps serving customers.",
+      "pains": [
+        "You don't have a website, or nobody finds the one you have.",
+        "People ask you things that could be written on your site.",
+        "Your customers speak English and Spanish, and your site only one."
+      ],
+      "steps": [
+        [
+          "We organize what you offer",
+          "Services, hours, area, frequent questions and how to contact you."
+        ],
+        [
+          "We design and write",
+          "A fast, mobile-friendly site with clear copy and SEO so Google knows what you do."
+        ],
+        [
+          "We connect it",
+          "WhatsApp button, contact form and, if you want, Celeste answering the basics 24/7."
+        ]
+      ],
+      "includes": [
+        "Website design",
+        "English and Spanish versions",
+        "SEO and local search",
+        "WhatsApp button and form",
+        "Pages for orders or quote requests",
+        "Optional AI chatbot (Celeste)"
+      ],
+      "ai": [
+        "Helps write the first drafts",
+        "Answers the basics through Celeste",
+        "Lets you know when messages come in"
+      ],
+      "you": [
+        "Which services and prices are shown",
+        "How your brand looks",
+        "Which questions go straight to you"
+      ],
+      "faqs": [
+        [
+          "Will my site rank first on Google?",
+          "We don't promise rankings. We do the work that helps Google understand you —SEO, clear copy, speed and your Google profile— and we track it with you."
+        ],
+        [
+          "Can my site be in English and Spanish?",
+          "Yes. That's what we recommend if your customers speak both languages."
+        ],
+        [
+          "Can I take orders through the site?",
+          "Yes. We build sites with WhatsApp ordering or order and quote requests."
+        ]
+      ],
+      "wa": "Hi, Apoyo Beta. I'd like information about an SEO website for my business.",
+      "card": "Fast, bilingual SEO websites that answer the basics after you close and lead to WhatsApp."
+    }
+  },
+  {
+    "img": "s-google",
+    "es": {
+      "slug": "perfil-de-google",
+      "name": "Perfil de Google y reseñas",
+      "meta_title": "Perfil de Google (Google Business) y reseñas reales para tu negocio | Apoyo Beta",
+      "meta_desc": "Revisamos y cuidamos tu perfil de Google para que te encuentren cerca: datos correctos, fotos, horarios, publicaciones y un sistema para pedir reseñas reales. Agencia de marketing para negocios latinos.",
+      "h1": "Que te encuentren cuando te buscan cerca",
+      "lead": "Cuando alguien busca «cerca de mí», lo primero que ve es el perfil de Google. Revisamos el tuyo, lo ponemos al día y te ayudamos a pedir reseñas reales a tus clientes.",
+      "img_alt": "Ilustración tipo cómic: Beta, el agente de Apoyo Beta, mira con un catalejo.",
+      "pains": [
+        "Tu negocio no aparece cuando buscan tu servicio cerca.",
+        "El perfil tiene horarios viejos, sin fotos o con datos mal puestos.",
+        "Tienes clientes contentos, pero pocas reseñas."
+      ],
+      "steps": [
+        [
+          "Auditamos tu perfil",
+          "Revisamos datos, categorías, horarios, fotos, servicios y reseñas, y te decimos qué falta."
+        ],
+        [
+          "Lo ponemos al día",
+          "Corregimos lo que haga falta y te dejamos un perfil completo y claro, en español y en inglés si lo necesitas."
+        ],
+        [
+          "Te ayudamos con las reseñas",
+          "Un sistema sencillo para pedir reseñas reales y respuestas preparadas para que contestes con tu estilo."
+        ]
+      ],
+      "includes": [
+        "Auditoría del perfil de Google",
+        "Actualización de datos, fotos y horarios",
+        "Publicaciones en el perfil",
+        "Sistema para pedir reseñas reales",
+        "Borradores de respuestas a reseñas",
+        "SEO local"
+      ],
+      "ai": [
+        "Revisa el perfil y lista lo que falta",
+        "Prepara borradores de respuestas a reseñas",
+        "Sugiere publicaciones para el perfil"
+      ],
+      "you": [
+        "A quién le pides una reseña",
+        "Qué respuesta se publica",
+        "Las ofertas y fotos que muestras"
+      ],
+      "faqs": [
+        [
+          "¿Pueden conseguirme reseñas?",
+          "Solo reales. Te ayudamos a pedirlas a tus clientes de forma fácil; nunca compramos ni inventamos reseñas."
+        ],
+        [
+          "¿Cuánto tarda en notarse?",
+          "Depende de tu zona y tu competencia. Te mostramos lo que cambiamos y lo vamos revisando contigo."
+        ],
+        [
+          "¿Sirve si no tengo local?",
+          "Sí, si atiendes a domicilio o por zona. Lo revisamos según cómo trabajas."
+        ]
+      ],
+      "wa": "Hola, Apoyo Beta. Quiero que revisen mi perfil de Google.",
+      "card": "Tu perfil de Google al día y un sistema sencillo para pedir reseñas reales, para que te encuentren cerca."
+    },
+    "en": {
+      "slug": "google-business-profile",
+      "name": "Google profile & reviews",
+      "meta_title": "Google Business Profile and real reviews for your business | Apoyo Beta",
+      "meta_desc": "We review and maintain your Google profile so people nearby find you: correct info, photos, hours, posts and a simple system to ask for real reviews. A marketing agency for Latino businesses.",
+      "h1": "Get found when people search nearby",
+      "lead": "When someone searches \"near me\", the first thing they see is the Google profile. We review yours, bring it up to date and help you ask customers for real reviews.",
+      "img_alt": "Comic-style illustration: Beta, Apoyo Beta's agent, looks through a spyglass.",
+      "pains": [
+        "Your business doesn't show up when people search for your service nearby.",
+        "Your profile has old hours, no photos or wrong info.",
+        "You have happy customers, but few reviews."
+      ],
+      "steps": [
+        [
+          "We audit your profile",
+          "We review info, categories, hours, photos, services and reviews, and tell you what's missing."
+        ],
+        [
+          "We bring it up to date",
+          "We fix what's needed and leave you a complete, clear profile, in English and Spanish if you need it."
+        ],
+        [
+          "We help with reviews",
+          "A simple way to ask for real reviews, plus drafted replies so you answer in your own style."
+        ]
+      ],
+      "includes": [
+        "Google profile audit",
+        "Info, photo and hours updates",
+        "Profile posts",
+        "A system to ask for real reviews",
+        "Drafted review replies",
+        "Local SEO"
+      ],
+      "ai": [
+        "Reviews the profile and lists what's missing",
+        "Drafts replies to reviews",
+        "Suggests posts for the profile"
+      ],
+      "you": [
+        "Who you ask for a review",
+        "Which reply gets posted",
+        "The offers and photos you show"
+      ],
+      "faqs": [
+        [
+          "Can you get me reviews?",
+          "Only real ones. We help you ask your customers easily; we never buy or fake reviews."
+        ],
+        [
+          "How long until I see a difference?",
+          "It depends on your area and competition. We show you what we changed and review it with you."
+        ],
+        [
+          "Does it help if I don't have a storefront?",
+          "Yes, if you serve customers at their place or by area. We review it based on how you work."
+        ]
+      ],
+      "wa": "Hi, Apoyo Beta. I'd like you to review my Google profile.",
+      "card": "An up-to-date Google profile and a simple way to ask for real reviews, so people nearby find you."
+    }
+  },
+  {
+    "img": "s-chatbot",
+    "es": {
+      "slug": "chatbot-whatsapp-ia",
+      "name": "Chatbot de WhatsApp con IA",
+      "meta_title": "Chatbot de WhatsApp con IA para atender clientes 24 horas: Celeste | Apoyo Beta",
+      "meta_desc": "Celeste es nuestro chatbot con IA: responde en WhatsApp, Instagram o tu página las 24 horas, con tu forma de hablar, y te pasa lo que necesita tu atención. En español y en inglés.",
+      "h1": "Celeste responde lo básico. Tú descansas.",
+      "lead": "Celeste es nuestro chatbot con IA: una asistente virtual que contesta mensajes en WhatsApp, Instagram o tu página las 24 horas, y te pasa a ti lo que necesita tu criterio.",
+      "img_alt": "Ilustración en plastilina: un hombre revisa su celular tranquilo mientras Celeste, la burbuja de chat, responde por él.",
+      "pains": [
+        "Contestas lo mismo veinte veces al día: horarios, precios, dirección.",
+        "Los mensajes de la noche se quedan sin respuesta hasta el otro día.",
+        "Te escriben en inglés y en español y no siempre das abasto."
+      ],
+      "steps": [
+        [
+          "Le enseñamos tu negocio",
+          "Tus preguntas frecuentes, tus servicios, tus horarios y tu forma de hablar."
+        ],
+        [
+          "Definimos qué te pasa a ti",
+          "Quejas, precios exactos, acuerdos y casos delicados siempre llegan a una persona."
+        ],
+        [
+          "La ponemos a trabajar",
+          "La conectamos a tu WhatsApp, Instagram o página y la ajustamos contigo las primeras semanas."
+        ]
+      ],
+      "includes": [
+        "Chatbot de WhatsApp con IA para ventas y soporte",
+        "Versión para mensajes de Instagram",
+        "Chat en tu página web",
+        "Respuestas en español y en inglés",
+        "Propuesta de horarios y toma de datos",
+        "Paso a una persona cuando hace falta"
+      ],
+      "ai": [
+        "Saluda y responde lo básico al instante",
+        "Propone horarios y toma los datos",
+        "Ordena los mensajes por tema"
+      ],
+      "you": [
+        "Precios exactos y acuerdos",
+        "Quejas y casos delicados",
+        "Qué puede y qué no puede decir Celeste"
+      ],
+      "faqs": [
+        [
+          "¿Celeste va a hablar como un robot?",
+          "La ajustamos con tu forma de hablar y tus palabras. Además, el cliente siempre puede pedir hablar con una persona."
+        ],
+        [
+          "¿Qué pasa con las preguntas que no sabe responder?",
+          "Te las pasa a ti. Definimos juntos qué temas siempre van a una persona."
+        ],
+        [
+          "¿Le escribe a gente que no me ha escrito?",
+          "No. Celeste responde a quien te escribe. No enviamos mensajes en frío."
+        ]
+      ],
+      "wa": "Hola, Apoyo Beta. Quiero información sobre Celeste, el chatbot de WhatsApp con IA.",
+      "card": "Celeste responde en WhatsApp, Instagram o tu página las 24 horas y te pasa lo que necesita tu atención."
+    },
+    "en": {
+      "slug": "ai-whatsapp-chatbot",
+      "name": "AI WhatsApp chatbot",
+      "meta_title": "AI WhatsApp chatbot that serves customers 24/7: Celeste | Apoyo Beta",
+      "meta_desc": "Celeste is our AI chatbot: it answers on WhatsApp, Instagram or your website 24/7, in your voice, and passes you whatever needs your attention. In English and Spanish.",
+      "h1": "Celeste answers the basics. You get some rest.",
+      "lead": "Celeste is our AI chatbot: a virtual assistant that answers messages on WhatsApp, Instagram or your website 24 hours a day, and passes you whatever needs your judgment.",
+      "img_alt": "Clay-style illustration: a man calmly checks his phone while Celeste, the chat bubble, answers for him.",
+      "pains": [
+        "You answer the same thing twenty times a day: hours, prices, address.",
+        "Night-time messages wait until the next day.",
+        "People write in English and Spanish and you can't keep up."
+      ],
+      "steps": [
+        [
+          "We teach it your business",
+          "Your frequent questions, services, hours and the way you talk."
+        ],
+        [
+          "We decide what goes to you",
+          "Complaints, exact prices, agreements and sensitive cases always reach a person."
+        ],
+        [
+          "We put it to work",
+          "We connect it to your WhatsApp, Instagram or website and fine-tune it with you in the first weeks."
+        ]
+      ],
+      "includes": [
+        "AI WhatsApp chatbot for sales and support",
+        "Instagram messages version",
+        "Chat on your website",
+        "Replies in English and Spanish",
+        "Suggests times and collects details",
+        "Hands off to a person when needed"
+      ],
+      "ai": [
+        "Greets and answers the basics instantly",
+        "Suggests times and collects details",
+        "Sorts messages by topic"
+      ],
+      "you": [
+        "Exact prices and agreements",
+        "Complaints and sensitive cases",
+        "What Celeste can and can't say"
+      ],
+      "faqs": [
+        [
+          "Will Celeste sound like a robot?",
+          "We tune it to your way of talking and your words. And customers can always ask to talk to a person."
+        ],
+        [
+          "What about questions it can't answer?",
+          "It passes them to you. Together we decide which topics always go to a person."
+        ],
+        [
+          "Does it message people who haven't written to me?",
+          "No. Celeste replies to people who message you. We don't send cold messages."
+        ]
+      ],
+      "wa": "Hi, Apoyo Beta. I'd like information about Celeste, the AI WhatsApp chatbot.",
+      "card": "Celeste answers on WhatsApp, Instagram or your site 24/7 and passes you what needs your attention."
+    }
+  },
+  {
+    "img": "s-apps",
+    "es": {
+      "slug": "apps-y-extensiones-a-medida",
+      "name": "Apps y extensiones a medida",
+      "meta_title": "Apps personalizadas y extensiones de Chrome para tu negocio | Apoyo Beta",
+      "meta_desc": "Creamos apps personalizadas y extensiones de navegador a la medida de tu negocio: lo que hoy haces en Excel, en papel o a mano, en una herramienta simple. Con IA cuando ayuda.",
+      "h1": "Creamos la app que tu negocio necesita",
+      "lead": "Lo que hoy haces en Excel, en papel o copiando y pegando, lo convertimos en una app o una extensión de navegador hecha para tu forma de trabajar. Sin pagar por funciones que no usas.",
+      "img_alt": "Ilustración 3D: un celular deja un recibo en una bandeja ordenada, con burbujas de mensaje verdes.",
+      "pains": [
+        "Tu negocio vive en hojas de Excel, cuadernos y chats.",
+        "Repites a mano la misma tarea en el computador todos los días.",
+        "Las apps que existen no se ajustan a cómo trabajas."
+      ],
+      "steps": [
+        [
+          "Miramos cómo trabajas hoy",
+          "Qué haces, en qué orden, con qué herramientas y dónde se te va el tiempo."
+        ],
+        [
+          "Diseñamos la herramienta",
+          "Una app o una extensión simple, con solo lo que necesitas, y con IA donde de verdad ayuda."
+        ],
+        [
+          "La instalamos y te acompañamos",
+          "Te enseñamos a usarla y la ajustamos con lo que vayas pidiendo."
+        ]
+      ],
+      "includes": [
+        "Apps personalizadas para tu operación",
+        "Extensiones de Chrome y de navegador a la medida",
+        "Automatización de tareas repetidas",
+        "Lectura de facturas con IA",
+        "Integración con las herramientas que ya usas",
+        "Instalación y acompañamiento"
+      ],
+      "ai": [
+        "Lee y ordena datos, facturas y mensajes",
+        "Hace la tarea repetida en segundos",
+        "Te muestra el resumen listo"
+      ],
+      "you": [
+        "Qué hace la app y qué no",
+        "Quién la usa en tu equipo",
+        "Las decisiones con lo que la app te muestra"
+      ],
+      "faqs": [
+        [
+          "¿Qué es una extensión de navegador?",
+          "Una pequeña herramienta que vive en tu Chrome y te ahorra pasos en las páginas que ya usas, por ejemplo copiar datos o preparar respuestas."
+        ],
+        [
+          "¿Necesito saber programar?",
+          "No. Nosotros la construimos; tú nos cuentas cómo trabajas y la usas."
+        ],
+        [
+          "¿La app es mía?",
+          "Lo dejamos claro por escrito en la propuesta antes de empezar, según el tipo de herramienta."
+        ]
+      ],
+      "wa": "Hola, Apoyo Beta. Quiero una app o extensión a la medida de mi negocio.",
+      "card": "Creamos apps personalizadas y extensiones de navegador para lo que hoy haces en Excel, en papel o a mano."
+    },
+    "en": {
+      "slug": "custom-apps-extensions",
+      "name": "Custom apps & extensions",
+      "meta_title": "Custom apps and Chrome extensions for your business | Apoyo Beta",
+      "meta_desc": "We build custom apps and browser extensions tailored to your business: what you do today in Excel, on paper or by hand, in a simple tool. With AI where it helps.",
+      "h1": "We build the app your business needs",
+      "lead": "What you do today in Excel, on paper or by copying and pasting, we turn into an app or browser extension made for the way you work. No paying for features you don't use.",
+      "img_alt": "3D illustration: a phone drops a receipt into a tidy tray, with green message bubbles.",
+      "pains": [
+        "Your business lives in spreadsheets, notebooks and chats.",
+        "You repeat the same computer task by hand every day.",
+        "Existing apps don't fit the way you work."
+      ],
+      "steps": [
+        [
+          "We look at how you work today",
+          "What you do, in what order, with which tools and where your time goes."
+        ],
+        [
+          "We design the tool",
+          "A simple app or extension with only what you need, and AI where it truly helps."
+        ],
+        [
+          "We set it up and support you",
+          "We teach you to use it and adjust it as you ask."
+        ]
+      ],
+      "includes": [
+        "Custom apps for your operation",
+        "Custom Chrome and browser extensions",
+        "Automation of repetitive tasks",
+        "AI invoice reading",
+        "Integration with tools you already use",
+        "Setup and support"
+      ],
+      "ai": [
+        "Reads and organizes data, invoices and messages",
+        "Does the repetitive task in seconds",
+        "Shows you a ready summary"
+      ],
+      "you": [
+        "What the app does and doesn't do",
+        "Who on your team uses it",
+        "The decisions based on what it shows you"
+      ],
+      "faqs": [
+        [
+          "What's a browser extension?",
+          "A small tool that lives in your Chrome and saves you steps on sites you already use, like copying data or preparing replies."
+        ],
+        [
+          "Do I need to know how to code?",
+          "No. We build it; you tell us how you work and you use it."
+        ],
+        [
+          "Do I own the app?",
+          "We put it in writing in the proposal before we start, depending on the kind of tool."
+        ]
+      ],
+      "wa": "Hi, Apoyo Beta. I'd like a custom app or extension for my business.",
+      "card": "We build custom apps and browser extensions for what you do today in Excel, on paper or by hand."
+    }
+  },
+  {
+    "img": "s-cuentas",
+    "es": {
+      "slug": "orden-de-cuentas-e-inventario",
+      "name": "Cuentas, inventario y recompra",
+      "meta_title": "Ordena tus cuentas, inventario y clientes sin volverte contador | Apoyo Beta",
+      "meta_desc": "Organiza ventas, compras, inventario, flujo de caja y contactos de WhatsApp con herramientas como Balancea, Cuadre y nuestro CRM de recompra. Para que sepas cuánto te quedó de verdad.",
+      "h1": "Tus cuentas claras, sin volverte contador",
+      "lead": "Pagos por Zelle, efectivo y tarjeta; recibos en el carro; clientes en el WhatsApp. Te ayudamos a ordenarlo todo en un solo lugar para que sepas cuánto vendiste, cuánto gastaste y cuánto te quedó.",
+      "img_alt": "Ilustración: un hombre organiza recibos en una bandeja azul con separadores verdes.",
+      "pains": [
+        "A fin de mes no sabes cuánto te quedó de verdad.",
+        "El inventario está en tu cabeza o en un cuaderno.",
+        "Tienes cientos de clientes en WhatsApp y no les vuelves a escribir."
+      ],
+      "steps": [
+        [
+          "Vemos cómo llevas las cuentas hoy",
+          "Cuaderno, Excel, fotos de recibos o nada: partimos de donde estás."
+        ],
+        [
+          "Elegimos la herramienta",
+          "Balancea, Cuadre, el CRM de recompra o un tablero a la medida, según lo que necesites."
+        ],
+        [
+          "Te enseñamos a llevarlo",
+          "Pocos pasos al día, con la IA ayudando a leer recibos y ordenar datos."
+        ]
+      ],
+      "includes": [
+        "Control de ventas y utilidad real",
+        "Inventario y compras",
+        "Flujo de caja",
+        "Tablero financiero a la medida",
+        "CRM de recompra por WhatsApp",
+        "Lectura de facturas con IA"
+      ],
+      "ai": [
+        "Lee recibos y facturas",
+        "Ordena ventas, gastos y contactos",
+        "Te arma el resumen del mes"
+      ],
+      "you": [
+        "Precios, compras y gastos",
+        "A qué clientes escribirles y cuándo",
+        "Las decisiones con tus números"
+      ],
+      "faqs": [
+        [
+          "¿Esto reemplaza a mi contador?",
+          "No. Te ayuda a tener tus números en orden; los temas tributarios y legales siguen siendo de tu contador."
+        ],
+        [
+          "¿El CRM de recompra manda mensajes masivos?",
+          "No enviamos mensajes en frío. El CRM te ayuda a escribirles a tus clientes con mensajes adecuados y autorizados."
+        ],
+        [
+          "¿Sirve para negocios de servicios?",
+          "Sí. Balancea contempla adaptaciones para negocios de servicios."
+        ]
+      ],
+      "wa": "Hola, Apoyo Beta. Quiero ordenar mis cuentas e inventario.",
+      "card": "Ventas, gastos, inventario y clientes en orden, para que sepas cuánto te quedó y a quién volver a escribirle."
+    },
+    "en": {
+      "slug": "bookkeeping-inventory-repeat-sales",
+      "name": "Numbers, inventory & repeat sales",
+      "meta_title": "Organize your numbers, inventory and customers without becoming an accountant | Apoyo Beta",
+      "meta_desc": "Organize sales, purchases, inventory, cash flow and WhatsApp contacts with tools like Balancea, Cuadre and our repeat-sales CRM. So you know what you really kept.",
+      "h1": "Clear numbers, without becoming an accountant",
+      "lead": "Zelle, cash and card payments; receipts in the car; customers in WhatsApp. We help you put it all in one place so you know what you sold, what you spent and what you kept.",
+      "img_alt": "Illustration: a man organizes receipts in a blue tray with green dividers.",
+      "pains": [
+        "At the end of the month you don't know what you really kept.",
+        "Inventory lives in your head or a notebook.",
+        "You have hundreds of customers on WhatsApp and never write to them again."
+      ],
+      "steps": [
+        [
+          "We see how you keep your numbers today",
+          "Notebook, Excel, photos of receipts or nothing: we start where you are."
+        ],
+        [
+          "We pick the tool",
+          "Balancea, Cuadre, the repeat-sales CRM or a custom dashboard, depending on what you need."
+        ],
+        [
+          "We teach you to keep it up",
+          "A few steps a day, with AI helping read receipts and organize data."
+        ]
+      ],
+      "includes": [
+        "Sales and real-profit tracking",
+        "Inventory and purchases",
+        "Cash flow",
+        "Custom financial dashboard",
+        "Repeat-sales CRM for WhatsApp",
+        "AI invoice reading"
+      ],
+      "ai": [
+        "Reads receipts and invoices",
+        "Organizes sales, expenses and contacts",
+        "Builds your monthly summary"
+      ],
+      "you": [
+        "Prices, purchases and expenses",
+        "Which customers to write to and when",
+        "Decisions based on your numbers"
+      ],
+      "faqs": [
+        [
+          "Does this replace my accountant?",
+          "No. It helps you keep your numbers in order; tax and legal matters stay with your accountant."
+        ],
+        [
+          "Does the repeat-sales CRM send mass messages?",
+          "We don't send cold messages. The CRM helps you write to your customers with appropriate, opt-in messages."
+        ],
+        [
+          "Does it work for service businesses?",
+          "Yes. Balancea can be adapted for service businesses."
+        ]
+      ],
+      "wa": "Hi, Apoyo Beta. I'd like to organize my numbers and inventory.",
+      "card": "Sales, expenses, inventory and customers in order, so you know what you kept and who to write to again."
+    }
+  },
+  {
+    "img": "s-educacion",
+    "es": {
+      "slug": "educacion-en-ia",
+      "name": "Educación e implementación de IA",
+      "meta_title": "Aprende a usar la IA en tu negocio: qué es un agente y cómo ponerlo a trabajar | Apoyo Beta",
+      "meta_desc": "Te enseñamos en español claro qué es la inteligencia artificial, qué es un agente de IA y cómo ponerlo a trabajar en tu negocio, con ejemplos de tu día a día. La IA ayuda; tú decides.",
+      "h1": "Aprende a poner la IA a trabajar para ti",
+      "lead": "Todo el mundo habla de IA, pero casi nadie explica cómo usarla en un negocio real. Te enseñamos, en español claro y con tus propios ejemplos, a delegarle tareas sin perder el control.",
+      "img_alt": "Ilustración en papel recortado: una emprendedora entrega una hoja a su computador, contenta.",
+      "pains": [
+        "Sientes que la IA es para expertos y te estás quedando atrás.",
+        "Probaste ChatGPT y no sabes cómo usarlo para tu negocio.",
+        "No sabes qué tareas puedes delegar y cuáles no."
+      ],
+      "steps": [
+        [
+          "Empezamos por tu día",
+          "Listamos las tareas que repites y elegimos las primeras que la IA puede hacer contigo."
+        ],
+        [
+          "Practicamos con tus casos",
+          "Respuestas a clientes, publicaciones, cotizaciones, cuentas: aprendes haciendo."
+        ],
+        [
+          "Lo dejamos funcionando",
+          "Te quedas con tus instrucciones listas y sabiendo qué revisar siempre."
+        ]
+      ],
+      "includes": [
+        "Qué es la IA y qué es un agente, sin jerga",
+        "Cómo delegar tareas a la IA",
+        "Instrucciones (prompts) listas para tu negocio",
+        "Implementación en tus herramientas",
+        "Acompañamiento mientras lo usas",
+        "Herramientas gratuitas para empezar"
+      ],
+      "ai": [
+        "Hace el primer borrador",
+        "Resume, ordena y traduce",
+        "Te recuerda lo pendiente"
+      ],
+      "you": [
+        "Qué tareas le delegas",
+        "Revisar antes de enviar o publicar",
+        "Todo lo que necesita criterio"
+      ],
+      "faqs": [
+        [
+          "¿Qué es un agente de IA?",
+          "Un trabajador digital que hace tareas por ti siguiendo tus instrucciones: responder, ordenar, preparar borradores. Tú decides qué hace y revisas el resultado."
+        ],
+        [
+          "¿Necesito pagar herramientas caras?",
+          "No necesariamente. Empezamos con lo que tengas y te mostramos opciones gratuitas cuando existen."
+        ],
+        [
+          "¿Es en español?",
+          "Sí, en español claro. También en inglés si lo prefieres."
+        ]
+      ],
+      "wa": "Hola, Apoyo Beta. Quiero aprender a usar la IA en mi negocio.",
+      "card": "Te enseñamos qué es un agente de IA y cómo ponerlo a trabajar en tu negocio, con ejemplos de tu día a día."
+    },
+    "en": {
+      "slug": "ai-education",
+      "name": "AI education & setup",
+      "meta_title": "Learn to use AI in your business: what an agent is and how to put it to work | Apoyo Beta",
+      "meta_desc": "We teach you in plain language what artificial intelligence is, what an AI agent is and how to put it to work in your business, with examples from your day. AI helps; you decide.",
+      "h1": "Learn to put AI to work for you",
+      "lead": "Everyone talks about AI, but almost nobody explains how to use it in a real business. We teach you, in plain language and with your own examples, how to hand off tasks without losing control.",
+      "img_alt": "Paper-cut illustration: a business owner happily hands a sheet of paper to her computer.",
+      "pains": [
+        "You feel AI is for experts and you're falling behind.",
+        "You tried ChatGPT and don't know how to use it for your business.",
+        "You don't know which tasks you can hand off and which you can't."
+      ],
+      "steps": [
+        [
+          "We start with your day",
+          "We list the tasks you repeat and pick the first ones AI can do with you."
+        ],
+        [
+          "We practice with your cases",
+          "Customer replies, posts, quotes, numbers: you learn by doing."
+        ],
+        [
+          "We leave it running",
+          "You keep your ready-made instructions and know what to always check."
+        ]
+      ],
+      "includes": [
+        "What AI and agents are, without jargon",
+        "How to hand off tasks to AI",
+        "Ready-made prompts for your business",
+        "Setup in your tools",
+        "Support while you use it",
+        "Free tools to get started"
+      ],
+      "ai": [
+        "Writes the first draft",
+        "Summarizes, organizes and translates",
+        "Reminds you of what's pending"
+      ],
+      "you": [
+        "Which tasks you hand off",
+        "Reviewing before sending or posting",
+        "Everything that needs judgment"
+      ],
+      "faqs": [
+        [
+          "What's an AI agent?",
+          "A digital worker that does tasks for you following your instructions: answering, organizing, preparing drafts. You decide what it does and review the result."
+        ],
+        [
+          "Do I need to pay for expensive tools?",
+          "Not necessarily. We start with what you have and show you free options when they exist."
+        ],
+        [
+          "Is it in Spanish?",
+          "Yes, in plain Spanish. In English too if you prefer."
+        ]
+      ],
+      "wa": "Hi, Apoyo Beta. I'd like to learn how to use AI in my business.",
+      "card": "We teach you what an AI agent is and how to put it to work in your business, with everyday examples."
+    }
+  }
+]

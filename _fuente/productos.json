@@ -1,0 +1,68 @@
+[
+  {
+    "svc": 6,
+    "es": [
+      "Balancea",
+      "Aplicación para organizar inventario, ventas, compras y finanzas en un solo lugar. También se adapta a negocios de servicios."
+    ],
+    "en": [
+      "Balancea",
+      "An app to keep inventory, sales, purchases and finances in one place. It can also be adapted for service businesses."
+    ]
+  },
+  {
+    "svc": 6,
+    "es": [
+      "Cuadre",
+      "Inventario, ventas y tu utilidad real: sabes qué se vende y cuánto te deja. Te la instalamos y te acompañamos."
+    ],
+    "en": [
+      "Cuadre",
+      "Inventory, sales and your real profit: know what sells and what it leaves you. We set it up and support you."
+    ]
+  },
+  {
+    "svc": 4,
+    "es": [
+      "Celeste",
+      "Chatbot de WhatsApp con IA para ventas y soporte, con versión para mensajes de Instagram. Responde lo básico y te pasa lo importante."
+    ],
+    "en": [
+      "Celeste",
+      "AI WhatsApp chatbot for sales and support, with a version for Instagram messages. Answers the basics and passes you what matters."
+    ]
+  },
+  {
+    "svc": 6,
+    "es": [
+      "CRM de recompra por WhatsApp",
+      "Ordena tus contactos y te ayuda a volver a escribirles a tus clientes con mensajes adecuados y autorizados, para que te vuelvan a comprar."
+    ],
+    "en": [
+      "Repeat-sales CRM for WhatsApp",
+      "Organizes your contacts and helps you write to customers again with appropriate, opt-in messages, so they buy from you again."
+    ]
+  },
+  {
+    "svc": 0,
+    "es": [
+      "Copiloto Beta",
+      "Panel con inteligencia artificial para gestionar tu publicidad en varios canales desde un solo lugar."
+    ],
+    "en": [
+      "Copiloto Beta",
+      "An AI dashboard to manage your advertising across channels from one place."
+    ]
+  },
+  {
+    "svc": 5,
+    "es": [
+      "Apps y extensiones a tu medida",
+      "¿No existe la herramienta que necesitas? La creamos: apps personalizadas y extensiones de navegador hechas para tu forma de trabajar."
+    ],
+    "en": [
+      "Apps & extensions made for you",
+      "Can't find the tool you need? We build it: custom apps and browser extensions made for the way you work."
+    ]
+  }
+]
