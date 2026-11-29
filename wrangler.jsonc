@@ -1,0 +1,13 @@
+{
+  // Sitio estático de apoyobeta.com en Cloudflare Workers.
+  // El worker (_worker/index.js) solo atiende los videos para servirlos por partes (Range);
+  // todo lo demás son archivos estáticos de esta carpeta.
+  "name": "apoyo-beta-web",
+  "main": "_worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/assets/video/*"]
+  }
+}

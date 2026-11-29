@@ -1,7 +1,8 @@
 // Sirve los videos por partes (HTTP Range / 206).
 // Safari en iPhone lo necesita para reproducir <video>, y todos los navegadores para adelantar o volver a ver.
-// Los archivos estáticos de Cloudflare Pages responden 200 completo aunque se pida un rango.
-export async function onRequest({ request, env }) {
+// Los archivos estáticos responden 200 completo aunque se pida un rango, por eso este worker
+// atiende solo /assets/video/*; todo lo demás lo sirve Cloudflare directamente.
+async function servirConRango(request, env) {
   if (request.method !== "GET" && request.method !== "HEAD") {
     return new Response("Method Not Allowed", { status: 405 });
   }
@@ -36,3 +37,11 @@ export async function onRequest({ request, env }) {
   headers.set("Content-Length", String(end - start + 1));
   return new Response(request.method === "HEAD" ? null : buf.slice(start, end + 1), { status: 206, headers });
 }
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname.startsWith("/assets/video/")) return servirConRango(request, env);
+    return env.ASSETS.fetch(request);
+  },
+};
