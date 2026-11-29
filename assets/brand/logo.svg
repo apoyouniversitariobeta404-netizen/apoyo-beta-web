@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="128 173 355 216">
+  <defs>
+    <linearGradient id="betaGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4ca9ff"/>
+      <stop offset="50%" stop-color="#00FF66"/>
+      <stop offset="100%" stop-color="#4ca9ff"/>
+    </linearGradient>
+  </defs>
+  <text x="306" y="215" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="46" letter-spacing="12" fill="url(#betaGradLight)">APOYO</text>
+  <text x="300" y="320" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="120" letter-spacing="-2" fill="url(#betaGradLight)">BETA</text>
+  <text x="300" y="375" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="30" letter-spacing="0.5" fill="#5A5A63">Agencia de Marketing</text>
+</svg>
