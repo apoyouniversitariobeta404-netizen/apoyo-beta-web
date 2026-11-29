@@ -69,51 +69,127 @@
     items.forEach(function (el) { el.classList.add("in"); });
   }
 
-  /* Videos que se reproducen solos al entrar (en silencio, en bucle).
-     Se cargan solo cuando están a la vista y se pausan al salir.
-     Si la persona pidió menos movimiento o ahorro de datos, queda la imagen fija. */
+  /* Videos: arrancan solos y en silencio cuando están a la vista, se ven UNA vez (sin bucle)
+     y tienen botones para pausar, activar/quitar el sonido y volver a ver.
+     Si la persona pidió menos movimiento o ahorro de datos, no arrancan solos. */
+  var VL = {
+    es: { pause: "Pausar", play: "Reproducir", soundOn: "Activar sonido", soundOff: "Quitar sonido", replay: "Volver a ver" },
+    en: { pause: "Pause", play: "Play", soundOn: "Turn sound on", soundOff: "Mute", replay: "Watch again" }
+  }[lang];
+  var ICO = {
+    pause: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
+    play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.9l10-6.5a1 1 0 0 0 0-1.7l-10-6.5A1 1 0 0 0 8 5.5z"/></svg>',
+    muted: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>',
+    sound: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+    replay: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>'
+  };
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var saveData = navigator.connection && navigator.connection.saveData;
-  var vids = document.querySelectorAll("video[data-auto]");
+  var players = [];
+
   function loadVideo(v) {
     if (v.dataset.loaded) return;
     v.querySelectorAll("source[data-src]").forEach(function (s) { s.src = s.getAttribute("data-src"); });
     v.load();
     v.dataset.loaded = "1";
   }
-  vids.forEach(function (v) {
-    v.muted = true;
-    v.addEventListener("playing", function () { v.classList.add("is-playing"); });
-  });
-  if (!reduce && !saveData && vids.length) {
-    if ("IntersectionObserver" in window) {
-      var vio = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          var v = e.target;
-          if (e.isIntersecting) {
-            loadVideo(v);
-            var p = v.play();
-            if (p && p.catch) p.catch(function () {});
-          } else if (!v.paused) {
-            v.pause();
-          }
-        });
-      }, { threshold: 0.25 });
-      vids.forEach(function (v) { vio.observe(v); });
-    } else {
-      vids.forEach(function (v) { loadVideo(v); v.play(); });
-    }
+  function btn(cls, label, icon) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "vbtn " + cls;
+    b.setAttribute("aria-label", label); b.title = label; b.innerHTML = icon;
+    return b;
   }
-  /* Botón para escuchar el reel con sonido */
-  document.querySelectorAll(".sound-btn").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var v = btn.parentNode.querySelector("video");
+
+  document.querySelectorAll("video[data-auto]").forEach(function (v) {
+    var box = v.parentNode;
+    v.muted = true;
+    v.loop = false;
+    var bar = document.createElement("div");
+    bar.className = "vctrl";
+    var bPlay = btn("vplay", VL.pause, ICO.pause);
+    bar.appendChild(bPlay);
+    var bSound = null;
+    if (v.dataset.audio !== "no") {
+      bSound = btn("vsound", VL.soundOn, ICO.muted);
+      bar.appendChild(bSound);
+    }
+    var bReplay = document.createElement("button");
+    bReplay.type = "button"; bReplay.className = "vreplay";
+    bReplay.innerHTML = ICO.replay + "<span>" + VL.replay + "</span>";
+    box.appendChild(bar);
+    box.appendChild(bReplay);
+    var st = { v: v, userPaused: false, ended: false };
+    players.push(st);
+
+    function sync() {
+      var playing = !v.paused && !v.ended;
+      bPlay.innerHTML = playing ? ICO.pause : ICO.play;
+      bPlay.setAttribute("aria-label", playing ? VL.pause : VL.play);
+      bPlay.title = playing ? VL.pause : VL.play;
+      if (bSound) {
+        bSound.innerHTML = v.muted ? ICO.muted : ICO.sound;
+        bSound.setAttribute("aria-label", v.muted ? VL.soundOn : VL.soundOff);
+        bSound.title = v.muted ? VL.soundOn : VL.soundOff;
+        bSound.classList.toggle("on", !v.muted);
+      }
+      box.classList.toggle("is-ended", st.ended);
+    }
+    function start() {
       loadVideo(v);
-      v.muted = false;
-      v.currentTime = 0;
-      v.controls = true;
-      v.play();
-      btn.remove();
+      st.ended = false;
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+      sync();
+    }
+    function muteOthers() {
+      players.forEach(function (o) { if (o.v !== v && !o.v.muted) { o.v.muted = true; o.v.dispatchEvent(new Event("volumechange")); } });
+    }
+    v.addEventListener("playing", function () { v.classList.add("is-playing"); sync(); });
+    v.addEventListener("pause", sync);
+    v.addEventListener("volumechange", sync);
+    v.addEventListener("ended", function () { st.ended = true; v.classList.remove("is-playing"); sync(); });
+
+    bPlay.addEventListener("click", function () {
+      if (v.paused || v.ended) { st.userPaused = false; if (v.ended) v.currentTime = 0; start(); }
+      else { st.userPaused = true; v.pause(); }
+    });
+    if (bSound) bSound.addEventListener("click", function () {
+      v.muted = !v.muted;
+      if (!v.muted) {
+        muteOthers();
+        if (v.paused || st.ended) { st.userPaused = false; v.currentTime = st.ended ? 0 : v.currentTime; start(); }
+      }
+      sync();
+    });
+    bReplay.addEventListener("click", function () { st.userPaused = false; v.currentTime = 0; start(); });
+    st.start = start;
+    sync();
+  });
+
+  if (players.length && "IntersectionObserver" in window) {
+    var vio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var st = players.filter(function (p) { return p.v === e.target; })[0];
+        if (!st) return;
+        if (e.isIntersecting) {
+          if (!reduce && !saveData && !st.userPaused && !st.ended && !st.v.hasAttribute("data-manual")) st.start();
+        } else if (!st.v.paused) {
+          st.v.pause();
+        }
+      });
+    }, { threshold: 0.35 });
+    players.forEach(function (p) { vio.observe(p.v); });
+  }
+
+  /* Copiar el enlace de la página */
+  document.querySelectorAll(".sh-copy").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var url = b.getAttribute("data-url");
+      var label = b.querySelector("span");
+      var old = label.textContent;
+      function done() { b.classList.add("done"); label.textContent = b.getAttribute("data-done"); setTimeout(function () { b.classList.remove("done"); label.textContent = old; }, 2200); }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () { window.prompt("", url); });
+      else window.prompt("", url);
     });
   });
 

@@ -1,0 +1,169 @@
+[
+  {
+    "id": "servicios",
+    "sections": [
+      "servicios",
+      "productos"
+    ],
+    "og": "puente",
+    "es": {
+      "slug": "servicios",
+      "name": "Servicios",
+      "meta_title": "Servicios de marketing, IA y tecnología para negocios latinos | Apoyo Beta",
+      "meta_desc": "Anuncios, contenido con IA, páginas web con SEO, perfil de Google, chatbot de WhatsApp, apps y extensiones a medida, orden de cuentas y educación en IA. Todo ajustado a tu negocio.",
+      "h1": "Todo lo que hacemos por tu negocio",
+      "lead": "Marketing, contenido, tecnología e inteligencia artificial bajo un mismo techo. Elige el servicio que necesitas o cuéntanos tu caso y te armamos la combinación."
+    },
+    "en": {
+      "slug": "en/services",
+      "name": "Services",
+      "meta_title": "Marketing, AI and tech services for Latino businesses | Apoyo Beta",
+      "meta_desc": "Ads, AI content, SEO websites, Google profile, WhatsApp chatbot, custom apps and extensions, bookkeeping organization and AI education. All tailored to your business.",
+      "h1": "Everything we do for your business",
+      "lead": "Marketing, content, technology and artificial intelligence under one roof. Pick the service you need, or tell us about your business and we'll put together the right mix."
+    }
+  },
+  {
+    "id": "como",
+    "sections": [
+      "tesuena",
+      "puente",
+      "promesa"
+    ],
+    "og": "puente",
+    "es": {
+      "slug": "como-trabajamos",
+      "name": "Cómo trabajamos",
+      "meta_title": "Cómo trabajamos: la IA hace lo repetido y tú decides | Apoyo Beta",
+      "meta_desc": "Somos el puente entre tu negocio y la inteligencia artificial: te escuchamos, lo armamos a tu medida y te enseñamos a manejarlo. Propuesta por escrito, sin promesas de milagros.",
+      "h1": "Somos el puente entre tu negocio y la IA",
+      "lead": "Te escuchamos, lo armamos a tu medida y te enseñamos a manejarlo. La IA hace lo repetido; tú sigues decidiendo lo importante."
+    },
+    "en": {
+      "slug": "en/how-we-work",
+      "name": "How we work",
+      "meta_title": "How we work: AI does the repetitive work, you decide | Apoyo Beta",
+      "meta_desc": "We're the bridge between your business and artificial intelligence: we listen, build it around you and teach you to run it. Written proposal, no miracle promises.",
+      "h1": "We're the bridge between your business and AI",
+      "lead": "We listen, build it around you and teach you to run it. AI does the repetitive work; you keep deciding what matters."
+    }
+  },
+  {
+    "id": "equipo",
+    "sections": [
+      "equipo",
+      "historias"
+    ],
+    "og": "beta",
+    "es": {
+      "slug": "beta-y-celeste",
+      "name": "Beta y Celeste",
+      "meta_title": "Beta, el agente de Apoyo Beta, y Celeste, nuestro chatbot con IA | Apoyo Beta",
+      "meta_desc": "Conoce a Beta, el agente que te explica paso a paso y toma las tareas repetidas, y a Celeste, la asistente con IA que responde en WhatsApp, Instagram o tu página las 24 horas.",
+      "h1": "Conoce a Beta y a Celeste",
+      "lead": "Beta te acompaña y te explica; Celeste responde a tus clientes a cualquier hora. Ninguno reemplaza a nadie: te quitan cargas de encima."
+    },
+    "en": {
+      "slug": "en/beta-and-celeste",
+      "name": "Beta & Celeste",
+      "meta_title": "Beta, Apoyo Beta's agent, and Celeste, our AI chatbot | Apoyo Beta",
+      "meta_desc": "Meet Beta, the agent who explains step by step and takes on repetitive tasks, and Celeste, the AI assistant who answers on WhatsApp, Instagram or your website 24/7.",
+      "h1": "Meet Beta and Celeste",
+      "lead": "Beta keeps you company and explains; Celeste answers your customers any time. Neither replaces anyone: they take weight off your shoulders."
+    }
+  },
+  {
+    "id": "productos",
+    "sections": [
+      "productos",
+      "promesa"
+    ],
+    "og": "s-cuentas",
+    "es": {
+      "slug": "productos",
+      "name": "Productos",
+      "meta_title": "Productos propios: Balancea, Cuadre, Celeste, CRM de recompra y más | Apoyo Beta",
+      "meta_desc": "Herramientas creadas por Apoyo Beta para el día a día de un negocio: inventario, ventas, utilidad real, chatbot de WhatsApp, recompra y publicidad. Y si no existe la que necesitas, la creamos.",
+      "h1": "Herramientas hechas en casa",
+      "lead": "Apps para ordenar tu negocio, atender a tus clientes y manejar tu publicidad. Y si la herramienta que necesitas no existe, la creamos a tu medida."
+    },
+    "en": {
+      "slug": "en/products",
+      "name": "Products",
+      "meta_title": "Our products: Balancea, Cuadre, Celeste, repeat-sales CRM and more | Apoyo Beta",
+      "meta_desc": "Tools built by Apoyo Beta for a business's day-to-day: inventory, sales, real profit, WhatsApp chatbot, repeat sales and advertising. And if the one you need doesn't exist, we build it.",
+      "h1": "Tools built in-house",
+      "lead": "Apps to organize your business, serve your customers and manage your advertising. And if the tool you need doesn't exist, we build it for you."
+    }
+  },
+  {
+    "id": "redes",
+    "sections": [
+      "reels",
+      "historias"
+    ],
+    "og": "poster",
+    "es": {
+      "slug": "redes",
+      "name": "Redes",
+      "meta_title": "Síguenos en redes: Instagram, TikTok, Facebook, YouTube y X | Apoyo Beta",
+      "meta_desc": "Cada semana explicamos, paso a paso, cómo poner la IA a trabajar en tu negocio. Mira nuestros reels y síguenos en Instagram @apoyo_beta, TikTok, Facebook, YouTube y X @apoyobeta.",
+      "h1": "Aprende con nosotros en redes",
+      "lead": "Reels, carruseles e historias que explican cómo se implementa la IA en un negocio real. Síguenos y compártelos con quien lo necesite."
+    },
+    "en": {
+      "slug": "en/social",
+      "name": "Social media",
+      "meta_title": "Follow us: Instagram, TikTok, Facebook, YouTube and X | Apoyo Beta",
+      "meta_desc": "Every week we explain, step by step, how to put AI to work in your business. Watch our reels and follow us on Instagram @apoyo_beta, TikTok, Facebook, YouTube and X @apoyobeta.",
+      "h1": "Learn with us on social media",
+      "lead": "Reels, carousels and stories that show how AI gets implemented in a real business. Follow us and share them with anyone who needs them."
+    }
+  },
+  {
+    "id": "preguntas",
+    "sections": [
+      "preguntas"
+    ],
+    "og": "hero",
+    "es": {
+      "slug": "preguntas",
+      "name": "Preguntas",
+      "meta_title": "Preguntas frecuentes sobre Apoyo Beta, la IA y nuestros servicios | Apoyo Beta",
+      "meta_desc": "¿Trabajan con negocios en Estados Unidos? ¿Necesito saber de tecnología? ¿La IA me va a reemplazar? ¿Cuánto cuesta? Resolvemos las dudas más comunes.",
+      "h1": "Preguntas frecuentes",
+      "lead": "Lo que casi todos nos preguntan antes de empezar. Si tu duda no está aquí, escríbenos por WhatsApp."
+    },
+    "en": {
+      "slug": "en/faq",
+      "name": "FAQ",
+      "meta_title": "Frequently asked questions about Apoyo Beta, AI and our services | Apoyo Beta",
+      "meta_desc": "Do you work with U.S. businesses? Do I need to know about technology? Will AI replace me? How much does it cost? Answers to the most common questions.",
+      "h1": "Frequently asked questions",
+      "lead": "What almost everyone asks us before getting started. If your question isn't here, message us on WhatsApp."
+    }
+  },
+  {
+    "id": "contacto",
+    "sections": [
+      "contacto"
+    ],
+    "og": "equipo",
+    "es": {
+      "slug": "contacto",
+      "name": "Contacto",
+      "meta_title": "Contacto: escríbenos por WhatsApp | Apoyo Beta, agencia de marketing",
+      "meta_desc": "Cuéntanos qué necesita tu negocio. Llena el formulario y se abre WhatsApp con tu mensaje listo, o escríbenos al +57 322 793 1667 o a contacto@apoyobeta.com. En español o en inglés.",
+      "h1": "Hablemos de tu negocio",
+      "lead": "Te toma un minuto. Respondemos en español o en inglés, y antes de empezar te mandamos una propuesta clara, por escrito."
+    },
+    "en": {
+      "slug": "en/contact",
+      "name": "Contact",
+      "meta_title": "Contact: message us on WhatsApp | Apoyo Beta, marketing agency",
+      "meta_desc": "Tell us what your business needs. Fill out the form and WhatsApp opens with your message ready, or write to +57 322 793 1667 or contacto@apoyobeta.com. In English or Spanish.",
+      "h1": "Let's talk about your business",
+      "lead": "It takes a minute. We reply in English or Spanish, and before we start we send you a clear, written proposal."
+    }
+  }
+]

@@ -1,0 +1,71 @@
+<!-- ============ CONTACTO ============ -->
+<section class="section" id="contacto">
+  <div class="wrap contact-grid">
+    <form class="form-card reveal" id="contact-form" novalidate>
+      <span class="kicker">{{ct_kicker}}</span>
+      <h2>{{ct_h2}}</h2>
+      <p>{{ct_p}}</p>
+      <div class="fields">
+        <div class="field">
+          <label for="f-nombre">{{f_name}}</label>
+          <input id="f-nombre" name="nombre" type="text" autocomplete="name" required placeholder="{{f_name_ph}}">
+        </div>
+        <div class="field">
+          <label for="f-negocio">{{f_biz}}</label>
+          <input id="f-negocio" name="negocio" type="text" autocomplete="organization" required placeholder="{{f_biz_ph}}">
+        </div>
+        <div class="field full">
+          <label for="f-lugar">{{f_place}}</label>
+          <select id="f-lugar" name="lugar">
+            <option value="">{{f_place_0}}</option>
+            <option value="{{f_place_1}}">{{f_place_1}}</option>
+            <option value="Colombia">Colombia</option>
+            <option value="{{f_place_3}}">{{f_place_3}}</option>
+          </select>
+        </div>
+        <fieldset class="field full">
+          <legend>{{f_help}} <span class="opt">{{f_help_opt}}</span></legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="ayuda" value="{{c1}}"><span>{{c1}}</span></label>
+            <label class="chip"><input type="checkbox" name="ayuda" value="{{c2}}"><span>{{c2}}</span></label>
+            <label class="chip"><input type="checkbox" name="ayuda" value="{{c3}}"><span>{{c3}}</span></label>
+            <label class="chip"><input type="checkbox" name="ayuda" value="{{c4}}"><span>{{c4}}</span></label>
+            <label class="chip"><input type="checkbox" name="ayuda" value="{{c5}}"><span>{{c5}}</span></label>
+            <label class="chip"><input type="checkbox" name="ayuda" value="{{c6}}"><span>{{c6}}</span></label>
+            <label class="chip"><input type="checkbox" name="ayuda" value="{{c7}}"><span>{{c7}}</span></label>
+            <label class="chip"><input type="checkbox" name="ayuda" value="{{c8}}"><span>{{c8}}</span></label>
+          </div>
+        </fieldset>
+        <div class="field full">
+          <label for="f-mensaje">{{f_msg}} <span class="opt">{{f_opt}}</span></label>
+          <textarea id="f-mensaje" name="mensaje" placeholder="{{f_msg_ph}}"></textarea>
+        </div>
+        <fieldset class="field full">
+          <legend>{{f_lang}}</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="idioma" value="{{f_lang_es_val}}" {{f_lang_es_checked}}><span>Español</span></label>
+            <label class="chip"><input type="radio" name="idioma" value="{{f_lang_en_val}}" {{f_lang_en_checked}}><span>English</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <p class="form-error" role="alert"></p>
+      <div class="form-foot">
+        <small>{{f_note}}</small>
+        <button class="btn btn-wa" type="submit">{{ico_wa}}{{f_submit}}</button>
+      </div>
+    </form>
+
+    <aside class="contact-side reveal d1">
+      <h3>{{side_h}}</h3>
+      <p>{{side_p}}</p>
+      <ul class="contact-list">
+        <li><a href="https://wa.me/573227931667?text={{wa_quick}}" target="_blank" rel="noopener">{{ico_wa}}<span>WhatsApp Business<small>+57 322 793 1667</small></span></a></li>
+        <li><a href="mailto:contacto@apoyobeta.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg><span>{{side_mail}}<small>contacto@apoyobeta.com</small></span></a></li>
+        <li><a href="https://www.instagram.com/apoyo_beta" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>Instagram<small>@apoyo_beta</small></span></a></li>
+      </ul>
+      <p class="where">{{side_where}}</p>
+      <img class="beta" src="/assets/img/beta-pixel.webp" width="353" height="683" alt="" loading="lazy">
+    </aside>
+  </div>
+</section>
+

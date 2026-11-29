@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="{{html_lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js")</script>
+<title>{{p_meta_title}}</title>
+<meta name="description" content="{{p_meta_desc}}">
+<link rel="canonical" href="{{share_url}}">
+<link rel="alternate" hreflang="es" href="{{p_url_es}}">
+<link rel="alternate" hreflang="en" href="{{p_url_en}}">
+<link rel="alternate" hreflang="x-default" href="{{p_url_es}}">
+<meta name="theme-color" content="#000B2C">
+{{og_tags}}
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/brand/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css?v={{version}}">
+<script type="application/ld+json">{{p_jsonld}}</script>
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+{{>encabezado}}
+<main id="main">
+
+<section class="hero hero--page">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{home}}">{{breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">{{p_name}}</span></nav>
+    <h1>{{p_h1}}</h1>
+    <p class="lead">{{p_lead}}</p>
+    <div class="ctas">
+      <a class="btn btn-wa" href="https://wa.me/573227931667?text={{wa_quick}}" target="_blank" rel="noopener">{{ico_wa}}{{svc_cta_btn}}</a>
+    </div>
+  </div>
+  <div class="hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path d="M0 70 C 360 10, 720 120, 1440 30 L1440 110 L0 110 Z" fill="#6CB145"/><path d="M0 86 C 380 30, 760 130, 1440 52 L1440 110 L0 110 Z" fill="#2B60A8"/><path d="M0 98 C 400 60, 800 130, 1440 76 L1440 110 L0 110 Z" fill="#F1F5FA"/></svg>
+  </div>
+</section>
+
+{{p_sections}}
+</main>
+{{>compartir}}
+{{>pie}}
+</body>
+</html>

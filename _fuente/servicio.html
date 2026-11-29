@@ -11,14 +11,7 @@
 <link rel="alternate" hreflang="en" href="{{s_url_en}}">
 <link rel="alternate" hreflang="x-default" href="{{s_url_es}}">
 <meta name="theme-color" content="#000B2C">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Apoyo Beta">
-<meta property="og:locale" content="{{og_locale}}">
-<meta property="og:title" content="{{s_meta_title}}">
-<meta property="og:description" content="{{s_meta_desc}}">
-<meta property="og:url" content="{{s_url}}">
-<meta property="og:image" content="https://www.apoyobeta.com/og-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
+{{og_tags}}
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/icon-32.png">
 <link rel="apple-touch-icon" href="/assets/brand/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,20 +28,20 @@
 <section class="hero hero--svc">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <nav class="crumbs" aria-label="breadcrumb"><a href="{{home}}">{{breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{home}}#servicios">{{nav_services}}</a><span aria-hidden="true">/</span><span aria-current="page">{{s_name}}</span></nav>
+      <nav class="crumbs" aria-label="breadcrumb"><a href="{{home}}">{{breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{u_servicios}}">{{nav_services}}</a><span aria-hidden="true">/</span><span aria-current="page">{{s_name}}</span></nav>
       <span class="eyebrow"><i></i>{{s_name}}</span>
       <h1>{{s_h1}}</h1>
       <p class="lead">{{s_lead}}</p>
       <div class="ctas">
         <a class="btn btn-wa" href="https://wa.me/573227931667?text={{s_wa}}" target="_blank" rel="noopener">{{ico_wa}}{{svc_cta_btn}}</a>
-        <a class="btn btn-ghost" href="{{home}}#servicios">{{all_services}}</a>
+        <a class="btn btn-ghost" href="{{u_servicios}}">{{all_services}}</a>
       </div>
     </div>
     <div class="hero-art reveal">
       <div class="glow"></div>
       <div class="frame frame--svc">
         <img src="/assets/img/{{s_img}}.webp" width="800" height="1200" alt="{{s_img_alt}}" fetchpriority="high">
-        <video class="bg-video" data-auto muted loop playsinline preload="none" poster="/assets/video/{{s_video}}.webp" aria-hidden="true" tabindex="-1"><source data-src="/assets/video/{{s_video}}.mp4" type="video/mp4"></video>
+        <video class="bg-video" data-auto data-audio="{{s_audio}}" muted playsinline preload="none" poster="/assets/video/{{s_video}}.webp" aria-hidden="true" tabindex="-1"><source data-src="/assets/video/{{s_video}}.mp4" type="video/mp4"></video>
         <span class="ai-tag">{{ai_tag}}</span>
       </div>
     </div>
@@ -125,7 +118,7 @@
       </div>
       <div class="ctas">
         <a class="btn btn-wa" href="https://wa.me/573227931667?text={{s_wa}}" target="_blank" rel="noopener">{{ico_wa}}{{svc_cta_btn}}</a>
-        <a class="btn btn-ghost" href="{{home}}#contacto">{{svc_cta_form}}</a>
+        <a class="btn btn-ghost" href="{{u_contacto}}">{{svc_cta_form}}</a>
       </div>
       <img src="/assets/img/beta-pixel.webp" width="353" height="683" alt="" loading="lazy">
     </div>
@@ -142,6 +135,7 @@
 </section>
 
 </main>
+{{>compartir}}
 {{>pie}}
 </body>
 </html>

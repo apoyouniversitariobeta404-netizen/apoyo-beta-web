@@ -1,0 +1,48 @@
+[
+  {
+    "v": "hero",
+    "es": "Tu negocio tiene un solo jugador: tú",
+    "en": "Your business has one player: you"
+  },
+  {
+    "v": "v-chatbot",
+    "es": "Tu negocio no se puede comer tus noches",
+    "en": "Your business can't eat up your nights"
+  },
+  {
+    "v": "v-educacion",
+    "es": "¿Qué es un agente de IA?",
+    "en": "What's an AI agent?"
+  },
+  {
+    "v": "v-cuentas",
+    "es": "Tus cuentas claras sin volverte contador",
+    "en": "Clear numbers without becoming an accountant"
+  },
+  {
+    "v": "v-google",
+    "es": "Que te encuentren: revisa tu perfil de Google",
+    "en": "Get found: check your Google profile"
+  },
+  {
+    "v": "v-contenido",
+    "es": "Convierte lo que siempre te preguntan en una publicación",
+    "en": "Turn what people always ask into a post"
+  },
+  {
+    "v": "v-web",
+    "es": "Tu página responde lo básico aunque hayas cerrado",
+    "en": "Your website answers the basics after you close"
+  },
+  {
+    "v": "v-anuncios",
+    "es": "La mesa de dos carriles",
+    "en": "The two-lane table"
+  },
+  {
+    "v": "v-apps",
+    "es": "¿Qué es una extensión?",
+    "en": "What's a browser extension?",
+    "audio": false
+  }
+]

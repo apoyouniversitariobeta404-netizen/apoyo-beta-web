@@ -13,6 +13,90 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/"/>
   </url>
   <url>
+    <loc>https://www.apoyobeta.com/servicios/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/services/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/en/services/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/services/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/como-trabajamos/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/como-trabajamos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/how-we-work/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/en/how-we-work/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/como-trabajamos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/how-we-work/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/beta-y-celeste/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/beta-y-celeste/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/beta-and-celeste/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/en/beta-and-celeste/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/beta-y-celeste/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/beta-and-celeste/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/productos/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/productos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/products/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/en/products/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/productos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/products/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/redes/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/redes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/social/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/en/social/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/redes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/social/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/preguntas/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/preguntas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/faq/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/en/faq/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/preguntas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/faq/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/contacto/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://www.apoyobeta.com/en/contact/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.apoyobeta.com/en/contact/"/>
+  </url>
+  <url>
     <loc>https://www.apoyobeta.com/servicios/anuncios-meta-google/</loc>
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.apoyobeta.com/servicios/anuncios-meta-google/"/>

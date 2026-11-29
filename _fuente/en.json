@@ -185,5 +185,13 @@
   "svc_cta_btn": "Message us on WhatsApp",
   "svc_cta_form": "I'd rather fill out the form",
   "svc_other_h": "Other services",
-  "sound_on": "Turn sound on"
+  "sound_on": "Turn sound on",
+  "ft_social": "Social media",
+  "share_h": "Share this page",
+  "share_copy": "Copy link",
+  "share_copied": "Link copied!",
+  "reels_kicker": "Our reels",
+  "reels_h2": "See how we explain it",
+  "reels_p": "Press play and turn the sound on. All made with AI, with Spanish voiceover.",
+  "reels_follow": "More on Instagram"
 }
