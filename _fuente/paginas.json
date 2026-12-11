@@ -24,6 +24,30 @@
     }
   },
   {
+    "id": "portafolio",
+    "sections": [
+      "portafolio",
+      "contacto"
+    ],
+    "og": "port-barrio-pizza",
+    "es": {
+      "slug": "portafolio",
+      "name": "Portafolio",
+      "meta_title": "Portafolio: páginas web para restaurantes, turismo y productos a mano | Apoyo Beta",
+      "meta_desc": "Mira páginas web que hicimos para distintos sectores: una pizzería en Virginia con pedidos por WhatsApp, una casa de descanso en Ibagué con reservas en Airbnb y un taller de arte en madera y resina.",
+      "h1": "Lo que hacemos, sector por sector",
+      "lead": "Páginas web publicadas y funcionando, hechas a la medida de cada negocio. Ábrelas, pruébalas y piensa en cómo se vería la tuya."
+    },
+    "en": {
+      "slug": "en/portfolio",
+      "name": "Portfolio",
+      "meta_title": "Portfolio: websites for restaurants, tourism and handmade goods | Apoyo Beta",
+      "meta_desc": "See websites we built for different industries: a pizzeria in Virginia with WhatsApp ordering, a getaway house in Ibagué with Airbnb booking and a wood and resin art workshop.",
+      "h1": "What we build, industry by industry",
+      "lead": "Live, working websites built around each business. Open them, try them and picture what yours could look like."
+    }
+  },
+  {
     "id": "como",
     "sections": [
       "tesuena",

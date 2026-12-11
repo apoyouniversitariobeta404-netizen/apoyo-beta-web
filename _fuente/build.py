@@ -2,14 +2,14 @@
 
   /                         inicio (español)      /en/                  inicio (inglés)
   /servicios/<slug>/        8 servicios           /en/services/<slug>/  8 servicios
-  /servicios/, /como-trabajamos/, /beta-y-celeste/, /productos/, /redes/, /preguntas/, /contacto/
+  /servicios/, /portafolio/, /como-trabajamos/, /beta-y-celeste/, /productos/, /redes/, /preguntas/, /contacto/
   (y sus equivalentes en /en/...)
   /og/*.jpg                 imágenes para compartir en redes
   sitemap.xml
 
 Uso:  python _fuente/build.py
 Textos: es.json / en.json (inicio y textos comunes), servicios.json, paginas.json,
-productos.json y reels.json. Bloques HTML: _encabezado, _pie, _compartir y _sec_*.html.
+productos.json, reels.json y portafolio.json. Bloques HTML: _encabezado, _pie, _compartir y _sec_*.html.
 No edites los .html generados a mano: se sobrescriben.
 """
 import html
@@ -182,6 +182,19 @@ def common(lang, strings, services, pages, products, reels):
             f'<source data-src="/assets/video/{r["v"]}.mp4" type="video/mp4"></video><span class="ai-tag">{strings["ai_tag"]}</span></div>'
             f'<figcaption>{html.escape(r[lang])}</figcaption></figure>')
     v["reels_cards"] = "\n".join(rc)
+    wk = []
+    for i, w in enumerate(load("portafolio.json")):
+        t = w[lang]
+        d = ["", " d1", " d2"][i % 3]
+        tags = "".join(f"<li>{html.escape(x)}</li>" for x in t["tags"])
+        wk.append(
+            f'      <a class="work reveal{d}" href="{w["url"]}" target="_blank" rel="noopener">'
+            f'<div class="shot"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><b>{w["host"]}</b></span>'
+            f'<img src="/assets/img/{w["img"]}.webp" width="1200" height="750" loading="lazy" decoding="async" alt="{esc(t["alt"])}"></div>'
+            f'<div class="txt"><span class="sector">{html.escape(t["sector"])}</span><h3>{html.escape(t["name"])}</h3>'
+            f'<p class="place">{html.escape(t["place"])}</p><p>{html.escape(t["desc"])}</p><ul class="tags">{tags}</ul>'
+            f'<span class="more">{strings["port_visit"]}{ARROW}<span class="sr-only"> ({strings["port_new_tab"]})</span></span></div></a>')
+    v["portfolio_cards"] = "\n".join(wk)
     return v
 
 

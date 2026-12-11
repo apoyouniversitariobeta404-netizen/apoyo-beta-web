@@ -413,6 +413,28 @@ fieldset.field{border:0;padding:0;margin:0}
 @media (max-width:900px){.reels-grid{grid-template-columns:1fr 1fr}.share-inner{justify-content:center;text-align:center}}
 @media (max-width:620px){.reels-grid{grid-template-columns:1fr}.sh span{display:none}.sh{padding:12px}}
 
+/* ---------- Portafolio ---------- */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.work{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+.work .shot{position:relative;background:var(--navy);padding:0 0 0}
+.work .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#E6ECF4;border-bottom:1px solid var(--line)}
+.work .bar i{width:9px;height:9px;border-radius:50%;background:#C3CEDD}
+.work .bar i:first-child{background:#F28B82}.work .bar i:nth-child(2){background:#F6C76A}.work .bar i:nth-child(3){background:#8BCB6E}
+.work .bar b{margin-left:8px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;font-size:.74rem;color:var(--muted);background:#fff;border-radius:999px;padding:3px 12px}
+.work .shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .6s ease}
+.work:hover .shot img{transform:scale(1.03)}
+.work .txt{display:flex;flex-direction:column;flex:1;padding:24px 24px 26px}
+.work .sector{align-self:flex-start;font-weight:700;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green-700);background:var(--green-100);border-radius:999px;padding:5px 12px;margin-bottom:14px}
+.work h3{font-size:1.25rem;margin-bottom:4px}
+.work .place{color:var(--blue);font-weight:600;font-size:.9rem;margin-bottom:10px}
+.work p{color:var(--muted);font-size:.96rem}
+.work .tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0}
+.work .tags li{font-size:.8rem;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.work:hover .more svg{transform:translateX(4px)}
+@media (max-width:1080px){.works{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.works{grid-template-columns:1fr}}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1080px){
   .pains{grid-template-columns:repeat(2,1fr)}

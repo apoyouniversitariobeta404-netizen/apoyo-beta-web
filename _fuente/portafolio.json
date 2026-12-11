@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://barriopizza.pages.dev/",
+    "img": "port-barrio-pizza",
+    "host": "barriopizza.pages.dev",
+    "es": {
+      "sector": "Restaurantes y comida",
+      "name": "Barrio Pizza",
+      "place": "Alexandria, VA · EE. UU.",
+      "desc": "Pizzería colombiana en el DMV. Menú con precios por tamaño y un carrito que arma el pedido y lo manda por WhatsApp con un toque. En español e inglés.",
+      "tags": ["Menú interactivo", "Pedidos por WhatsApp", "Bilingüe"],
+      "alt": "Página de inicio de Barrio Pizza con la pizza mitad hawaiana y mitad pollo con champiñones"
+    },
+    "en": {
+      "sector": "Restaurants & food",
+      "name": "Barrio Pizza",
+      "place": "Alexandria, VA · USA",
+      "desc": "A Colombian pizzeria in the DMV. Menu with prices by size and a cart that builds the order and sends it over WhatsApp in one tap. In Spanish and English.",
+      "tags": ["Interactive menu", "WhatsApp orders", "Bilingual"],
+      "alt": "Barrio Pizza home page with a half Hawaiian, half chicken and mushroom pizza"
+    }
+  },
+  {
+    "url": "https://la-casita-ibague.pages.dev/",
+    "img": "port-la-casita",
+    "host": "la-casita-ibague.pages.dev",
+    "es": {
+      "sector": "Turismo y alojamiento",
+      "name": "La Casita · Coffee and Landscape",
+      "place": "Ibagué, Tolima · Colombia",
+      "desc": "Casa de descanso en una finca. Recorrido por la casa con planos piso por piso, modo día y noche, álbum de fotos, cómo llegar y reserva directa en Airbnb.",
+      "tags": ["Recorrido interactivo", "Planos por piso", "Reservas en Airbnb"],
+      "alt": "Página de La Casita con la fachada blanca de la casa, palmeras y el botón para reservar en Airbnb"
+    },
+    "en": {
+      "sector": "Tourism & lodging",
+      "name": "La Casita · Coffee and Landscape",
+      "place": "Ibagué, Tolima · Colombia",
+      "desc": "A getaway house on a farm. A walk-through of the house with floor-by-floor plans, day and night mode, a photo album, directions and direct booking on Airbnb.",
+      "tags": ["Interactive tour", "Floor plans", "Airbnb booking"],
+      "alt": "La Casita page showing the white house, palm trees and the Airbnb booking button"
+    }
+  },
+  {
+    "url": "https://bajo-vidrio.pages.dev/",
+    "img": "port-bajo-vidrio",
+    "host": "bajo-vidrio.pages.dev",
+    "es": {
+      "sector": "Arte y productos a mano",
+      "name": "Bajo Vidrio",
+      "place": "Taller en Colombia · ventas en EE. UU.",
+      "desc": "Taller de piezas pintadas a mano en madera y resina. Video del proceso, catálogo de diseños, precios en dólares y un armador de pedidos que termina en WhatsApp.",
+      "tags": ["Catálogo con video", "Precios en dólares", "Pedidos a la medida"],
+      "alt": "Página de Bajo Vidrio con el título «Pintado a mano. Guardado bajo vidrio.» sobre un vertido de resina"
+    },
+    "en": {
+      "sector": "Art & handmade goods",
+      "name": "Bajo Vidrio",
+      "place": "Workshop in Colombia · sells to the USA",
+      "desc": "A workshop of hand-painted wood and resin pieces. Process video, design catalog, prices in dollars and an order builder that ends in WhatsApp.",
+      "tags": ["Video catalog", "Prices in USD", "Custom orders"],
+      "alt": "Bajo Vidrio page with the headline “Hand-painted. Kept under glass.” over a resin pour"
+    }
+  }
+]
