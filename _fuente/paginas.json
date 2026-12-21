@@ -9,10 +9,10 @@
     "es": {
       "slug": "servicios",
       "name": "Servicios",
-      "meta_title": "Servicios de marketing, IA y tecnología para negocios latinos | Apoyo Beta",
-      "meta_desc": "Anuncios, contenido con IA, páginas web con SEO, perfil de Google, chatbot de WhatsApp, apps y extensiones a medida, orden de cuentas y educación en IA. Todo ajustado a tu negocio.",
+      "meta_title": "Servicios de marketing digital para negocios latinos | Apoyo Beta",
+      "meta_desc": "Marketing digital: chatbot para WhatsApp, diseño web, SEO local (local SEO), contenido con IA, anuncios y apps a medida. Todo ajustado a tu negocio.",
       "h1": "Todo lo que hacemos por tu negocio",
-      "lead": "Marketing, contenido, tecnología e inteligencia artificial bajo un mismo techo. Elige el servicio que necesitas o cuéntanos tu caso y te armamos la combinación."
+      "lead": "Servicios de marketing digital bajo un mismo techo: chatbot para WhatsApp, diseño web, SEO local (local SEO) y contenido con IA. Elige el servicio que necesitas o cuéntanos tu caso."
     },
     "en": {
       "slug": "en/services",
@@ -107,7 +107,7 @@
       "slug": "productos",
       "name": "Productos",
       "meta_title": "Productos propios: Balancea, Cuadre, Celeste, CRM de recompra y más | Apoyo Beta",
-      "meta_desc": "Herramientas creadas por Apoyo Beta para el día a día de un negocio: inventario, ventas, utilidad real, chatbot de WhatsApp, recompra y publicidad. Y si no existe la que necesitas, la creamos.",
+      "meta_desc": "Herramientas creadas por Apoyo Beta para el día a día de un negocio: inventario, ventas, utilidad real, chatbot para WhatsApp, recompra y publicidad. Y si no existe la que necesitas, la creamos.",
       "h1": "Herramientas hechas en casa",
       "lead": "Apps para ordenar tu negocio, atender a tus clientes y manejar tu publicidad. Y si la herramienta que necesitas no existe, la creamos a tu medida."
     },
@@ -176,7 +176,7 @@
     "es": {
       "slug": "contacto",
       "name": "Contacto",
-      "meta_title": "Contacto: escríbenos por WhatsApp | Apoyo Beta, agencia de marketing",
+      "meta_title": "Contacto: escríbenos por WhatsApp | Apoyo Beta, agencia de marketing digital",
       "meta_desc": "Cuéntanos qué necesita tu negocio. Llena el formulario y se abre WhatsApp con tu mensaje listo, o escríbenos al +57 322 793 1667 o a contacto@apoyobeta.com. En español o en inglés.",
       "h1": "Hablemos de tu negocio",
       "lead": "Te toma un minuto. Respondemos en español o en inglés, y antes de empezar te mandamos una propuesta clara, por escrito."

@@ -5,7 +5,7 @@
       "slug": "anuncios-meta-google",
       "name": "Anuncios en Meta y Google",
       "meta_title": "Anuncios en Facebook, Instagram y Google para negocios latinos | Apoyo Beta",
-      "meta_desc": "Campañas en Meta y Google pensadas para traerte conversaciones reales por WhatsApp, en español y en inglés. Sin promesas de milagros. Agencia de marketing para emprendedores latinos.",
+      "meta_desc": "Campañas en Meta y Google pensadas para traerte conversaciones reales por WhatsApp, en español y en inglés. Sin promesas de milagros. Agencia de marketing digital para emprendedores latinos.",
       "h1": "Anuncios que te traen conversaciones, no solo clics",
       "lead": "Pagas publicidad en Facebook, Instagram o Google y no sabes si sirvió. Armamos campañas pensadas para que la gente correcta te escriba, y te explicamos qué está pasando con tu plata.",
       "img_alt": "Ilustración tipo cómic: una emprendedora muestra la foto de un producto, lista para anunciarlo.",
@@ -131,10 +131,10 @@
     "img": "s-contenido",
     "es": {
       "slug": "contenido-con-ia",
-      "name": "Contenido y marca con IA",
-      "meta_title": "Contenido para redes sociales con IA: reels, carruseles y publicaciones | Apoyo Beta",
-      "meta_desc": "Guiones, reels, carruseles, imágenes, voz y música hechos con IA y revisados por personas. Contenido que explica tu negocio y conecta con tus clientes. Siempre avisamos qué se hizo con IA.",
-      "h1": "Contenido para tus redes, hecho con IA y con alma",
+      "name": "Contenido con IA y marca",
+      "meta_title": "Contenido con IA para redes sociales: reels, carruseles y publicaciones | Apoyo Beta",
+      "meta_desc": "Contenido con IA: guiones, reels, carruseles, imágenes, voz y música hechos con IA y revisados por personas. Contenido que explica tu negocio y conecta con tus clientes. Siempre avisamos qué se hizo con IA.",
+      "h1": "Contenido con IA para tus redes, con alma",
       "lead": "Sabes que tienes que publicar, pero no te da el tiempo ni sabes qué decir. Creamos reels, carruseles, publicaciones e historias que cuentan lo que haces, con la IA como herramienta y personas revisando todo.",
       "img_alt": "Ilustración tipo cómic: una costurera feliz con una tarjeta en la mano, junto a Beta, el agente de Apoyo Beta.",
       "pains": [
@@ -259,9 +259,9 @@
     "img": "s-web",
     "es": {
       "slug": "paginas-web-seo",
-      "name": "Páginas web con SEO",
-      "meta_title": "Páginas web con SEO para negocios latinos, en español e inglés | Apoyo Beta",
-      "meta_desc": "Diseñamos páginas web rápidas, con SEO y en español e inglés, que responden lo básico aunque hayas cerrado y llevan a tus clientes a WhatsApp. Agencia de marketing para emprendedores latinos.",
+      "name": "Diseño web con SEO local",
+      "meta_title": "Diseño web con SEO local para negocios latinos, en español e inglés | Apoyo Beta",
+      "meta_desc": "Diseño web con SEO local: páginas rápidas y en español e inglés, que responden lo básico aunque hayas cerrado y llevan a tus clientes a WhatsApp. Agencia de marketing digital para emprendedores latinos.",
       "h1": "Una página que trabaja aunque tú hayas cerrado",
       "lead": "Cuando alguien te busca de noche, tu página puede contarle tus horarios, tus servicios y cómo escribirte. La diseñamos rápida, clara, bilingüe y pensada para que Google la entienda.",
       "img_alt": "Ilustración: un hombre cierra la reja de su local al atardecer mientras su página sigue atendiendo.",
@@ -317,7 +317,7 @@
         ]
       ],
       "wa": "Hola, Apoyo Beta. Quiero información sobre una página web con SEO para mi negocio.",
-      "card": "Páginas rápidas, bilingües y con SEO que responden lo básico aunque hayas cerrado y llevan a WhatsApp."
+      "card": "Diseño web con SEO local: páginas rápidas y bilingües que responden lo básico aunque hayas cerrado y llevan a WhatsApp."
     },
     "en": {
       "slug": "websites-seo",
@@ -387,9 +387,9 @@
     "img": "s-google",
     "es": {
       "slug": "perfil-de-google",
-      "name": "Perfil de Google y reseñas",
-      "meta_title": "Perfil de Google (Google Business) y reseñas reales para tu negocio | Apoyo Beta",
-      "meta_desc": "Revisamos y cuidamos tu perfil de Google para que te encuentren cerca: datos correctos, fotos, horarios, publicaciones y un sistema para pedir reseñas reales. Agencia de marketing para negocios latinos.",
+      "name": "SEO local: Perfil de Google y reseñas",
+      "meta_title": "SEO local (local SEO): Perfil de Google y reseñas para tu negocio | Apoyo Beta",
+      "meta_desc": "SEO local (local SEO): revisamos y cuidamos tu perfil de Google para que te encuentren cerca: datos correctos, fotos, horarios, publicaciones y un sistema para pedir reseñas reales. Agencia de marketing digital para negocios latinos.",
       "h1": "Que te encuentren cuando te buscan cerca",
       "lead": "Cuando alguien busca «cerca de mí», lo primero que ve es el perfil de Google. Revisamos el tuyo, lo ponemos al día y te ayudamos a pedir reseñas reales a tus clientes.",
       "img_alt": "Ilustración tipo cómic: Beta, el agente de Apoyo Beta, mira con un catalejo.",
@@ -445,7 +445,7 @@
         ]
       ],
       "wa": "Hola, Apoyo Beta. Quiero que revisen mi perfil de Google.",
-      "card": "Tu perfil de Google al día y un sistema sencillo para pedir reseñas reales, para que te encuentren cerca."
+      "card": "SEO local (local SEO): tu perfil de Google al día y un sistema sencillo para pedir reseñas reales, para que te encuentren cerca."
     },
     "en": {
       "slug": "google-business-profile",
@@ -515,11 +515,11 @@
     "img": "s-chatbot",
     "es": {
       "slug": "chatbot-whatsapp-ia",
-      "name": "Chatbot de WhatsApp con IA",
-      "meta_title": "Chatbot de WhatsApp con IA para atender clientes 24 horas: Celeste | Apoyo Beta",
-      "meta_desc": "Celeste es nuestro chatbot con IA: responde en WhatsApp, Instagram o tu página las 24 horas, con tu forma de hablar, y te pasa lo que necesita tu atención. En español y en inglés.",
+      "name": "Chatbot para WhatsApp con IA",
+      "meta_title": "Chatbot para WhatsApp con IA para negocios latinos: Celeste | Apoyo Beta",
+      "meta_desc": "Celeste es un chatbot para WhatsApp con IA: responde en WhatsApp, Instagram o tu página las 24 horas, con tu forma de hablar, y te pasa lo que necesita tu atención. En español y en inglés.",
       "h1": "Celeste responde lo básico. Tú descansas.",
-      "lead": "Celeste es nuestro chatbot con IA: una asistente virtual que contesta mensajes en WhatsApp, Instagram o tu página las 24 horas, y te pasa a ti lo que necesita tu criterio.",
+      "lead": "Celeste es un chatbot para WhatsApp con IA: una asistente virtual que contesta mensajes en WhatsApp, Instagram o tu página las 24 horas, y te pasa a ti lo que necesita tu criterio.",
       "img_alt": "Ilustración en plastilina: un hombre revisa su celular tranquilo mientras Celeste, la burbuja de chat, responde por él.",
       "pains": [
         "Contestas lo mismo veinte veces al día: horarios, precios, dirección.",
@@ -541,7 +541,7 @@
         ]
       ],
       "includes": [
-        "Chatbot de WhatsApp con IA para ventas y soporte",
+        "Chatbot para WhatsApp con IA para ventas y soporte",
         "Versión para mensajes de Instagram",
         "Chat en tu página web",
         "Respuestas en español y en inglés",
@@ -573,7 +573,7 @@
         ]
       ],
       "wa": "Hola, Apoyo Beta. Quiero información sobre Celeste, el chatbot de WhatsApp con IA.",
-      "card": "Celeste responde en WhatsApp, Instagram o tu página las 24 horas y te pasa lo que necesita tu atención."
+      "card": "Chatbot para WhatsApp con IA: Celeste responde preguntas frecuentes y te pasa lo que necesita tu atención."
     },
     "en": {
       "slug": "ai-whatsapp-chatbot",
