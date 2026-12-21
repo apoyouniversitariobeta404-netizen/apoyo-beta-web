@@ -1,8 +1,8 @@
 {
   // Sitio estatico de apoyobeta.com en Cloudflare Workers.
-  // El worker (_worker/index.js) solo atiende los videos para servirlos por partes (Range);
-  // todo lo demas son archivos estaticos de esta carpeta.
-  // _redirects: host canonico www + URLs viejas. 404.html: pagina de error propia.
+  // El worker (_worker/index.js) atiende primero: redirecciones SEO (apex a www
+  // y URLs viejas) y los videos por partes (Range). Lo demas: archivos estaticos.
+  // 404.html: pagina de error propia. NO crear _redirects: rompe el build.
   "name": "apoyo-beta-web",
   "main": "_worker/index.js",
   "compatibility_date": "2026-11-01",
@@ -10,6 +10,6 @@
     "directory": "./",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/assets/video/*"]
+    "run_worker_first": ["/*"]
   }
 }
