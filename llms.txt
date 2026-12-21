@@ -1,24 +1,24 @@
 # Apoyo Beta
 
-> Agencia de marketing digital para emprendedores latinos en EE. UU. y Colombia, con base en Bogota. Ayuda a negocios pequenos a conseguir clientes con anuncios, contenido, paginas web con SEO, SEO local (perfil de Google y resenas), chatbots de WhatsApp con IA, apps a medida y educacion en IA. Sitio en espanol e ingles.
+> Agencia de marketing digital para emprendedores latinos en EE. UU. y Colombia, con base en Bogotá. Ayuda a negocios pequeños a conseguir clientes con anuncios, contenido, páginas web con SEO, SEO local (perfil de Google y reseñas), chatbots de WhatsApp con IA, apps a medida y educación en IA. Sitio en español e inglés.
 
-Contacto: hola@apoyobeta.com - WhatsApp +57 322 793 1667 - Bogota, Colombia. Atencion remota en EE. UU. y Colombia.
+Contacto: contacto@apoyobeta.com - WhatsApp +57 322 793 1667 - Bogotá, Colombia. Atención remota en EE. UU. y Colombia.
 
 ## Servicios
 
 - [Servicios](https://www.apoyobeta.com/servicios/): todos los servicios
 - [Anuncios en Meta y Google](https://www.apoyobeta.com/servicios/anuncios-meta-google/)
 - [Contenido con IA](https://www.apoyobeta.com/servicios/contenido-con-ia/)
-- [Paginas web y SEO](https://www.apoyobeta.com/servicios/paginas-web-seo/)
-- [SEO local: perfil de Google y resenas](https://www.apoyobeta.com/servicios/perfil-de-google/)
+- [Páginas web y SEO](https://www.apoyobeta.com/servicios/paginas-web-seo/)
+- [SEO local: perfil de Google y reseñas](https://www.apoyobeta.com/servicios/perfil-de-google/)
 - [Chatbot de WhatsApp con IA](https://www.apoyobeta.com/servicios/chatbot-whatsapp-ia/)
 - [Apps y extensiones a medida](https://www.apoyobeta.com/servicios/apps-y-extensiones-a-medida/)
 - [Orden de cuentas, inventario y recompra](https://www.apoyobeta.com/servicios/orden-de-cuentas-e-inventario/)
-- [Educacion en IA](https://www.apoyobeta.com/servicios/educacion-en-ia/)
+- [Educación en IA](https://www.apoyobeta.com/servicios/educacion-en-ia/)
 
 ## Empresa
 
-- [Como trabajamos](https://www.apoyobeta.com/como-trabajamos/)
+- [Cómo trabajamos](https://www.apoyobeta.com/como-trabajamos/)
 - [Portafolio](https://www.apoyobeta.com/portafolio/)
 - [Productos](https://www.apoyobeta.com/productos/)
 - [Preguntas frecuentes](https://www.apoyobeta.com/preguntas/)
