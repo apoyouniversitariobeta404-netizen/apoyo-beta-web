@@ -153,8 +153,8 @@ def work_card(w, i, lang, strings, full):
             f'<span class="sr-only"> {html.escape(t["name"])} ({strings["port_new_tab"]})</span></a>')
     anchor = f' id="{w["id"]}"' if full else ""
     out = (f'      <article class="work reveal{["", " d1", " d2"][i % 3]}"{anchor}>'
-           f'<div class="shot"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><b>{w["host"]}</b></span>'
-           f'<img src="/assets/img/{w["img"]}.webp" width="1200" height="750" loading="lazy" decoding="async" alt="{esc(t["alt"])}"></div>'
+           f'<a class="shot" href="{w["url"]}" target="_blank" rel="{rel}"><span class="bar"><i></i><i></i><i></i><b>{w["host"]}</b></span>'
+           f'<img src="/assets/img/{w["img"]}.webp" width="1200" height="750" loading="lazy" decoding="async" alt="{esc(t["alt"])}"></a>'
            f'<div class="txt"><p class="labels"><span class="sector">{html.escape(t["sector"])}</span>'
            f'<span class="badge badge--{kind}">{strings["port_b_" + kind]}</span></p>'
            f'<h3>{html.escape(t["name"])}</h3><p class="place">{html.escape(t["place"])}</p>')
