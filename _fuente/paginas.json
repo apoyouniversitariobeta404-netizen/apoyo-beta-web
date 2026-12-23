@@ -3,6 +3,7 @@
     "id": "servicios",
     "sections": [
       "servicios",
+      "portalink",
       "productos"
     ],
     "og": "puente",
@@ -26,25 +27,25 @@
   {
     "id": "portafolio",
     "sections": [
-      "portafolio",
+      "trabajos",
       "contacto"
     ],
     "og": "port-barrio-pizza",
     "es": {
       "slug": "portafolio",
       "name": "Portafolio",
-      "meta_title": "Portafolio: páginas web para restaurantes, turismo y productos a mano | Apoyo Beta",
-      "meta_desc": "Mira páginas web que hicimos para distintos sectores: una pizzería en Virginia con pedidos por WhatsApp, una casa de descanso en Ibagué con reservas en Airbnb y un taller de arte en madera y resina.",
-      "h1": "Lo que hacemos, sector por sector",
-      "lead": "Páginas web publicadas y funcionando, hechas a la medida de cada negocio. Ábrelas, pruébalas y piensa en cómo se vería la tuya."
+      "meta_title": "Portafolio de páginas web para emprendedores latinos en USA | Apoyo Beta",
+      "meta_desc": "Portafolio de páginas web, demos y herramientas para emprendedores latinos en USA: restaurantes, turismo, barberías, carros usados y clínicas dentales. Ábrelas y pruébalas.",
+      "h1": "Páginas web para emprendedores latinos, por tipo de negocio",
+      "lead": "Trabajos, demos y herramientas de Apoyo Beta. En cada uno ves el problema, lo que armamos y el enlace para probarlo."
     },
     "en": {
       "slug": "en/portfolio",
       "name": "Portfolio",
-      "meta_title": "Portfolio: websites for restaurants, tourism and handmade goods | Apoyo Beta",
-      "meta_desc": "See websites we built for different industries: a pizzeria in Virginia with WhatsApp ordering, a getaway house in Ibagué with Airbnb booking and a wood and resin art workshop.",
-      "h1": "What we build, industry by industry",
-      "lead": "Live, working websites built around each business. Open them, try them and picture what yours could look like."
+      "meta_title": "Website portfolio for Latino entrepreneurs in the USA | Apoyo Beta",
+      "meta_desc": "Portfolio of websites, demos and tools for Latino entrepreneurs in the USA: restaurants, tourism, barbershops, used cars and dental clinics. Open them and try them.",
+      "h1": "Websites for Latino entrepreneurs, by type of business",
+      "lead": "Work, demos and tools by Apoyo Beta. For each one you see the problem, what we built and the link to try it."
     }
   },
   {

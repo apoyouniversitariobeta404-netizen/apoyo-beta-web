@@ -381,7 +381,15 @@
       "wa": "Hi, Apoyo Beta. I'd like information about an SEO website for my business.",
       "card": "Fast, bilingual SEO websites that answer the basics after you close and lead to WhatsApp."
     },
-    "video": "v-web"
+    "video": "v-web",
+    "works": [
+      "barrio-pizza",
+      "la-casita",
+      "memor-art",
+      "casa-majanos",
+      "barberia",
+      "carros-usados"
+    ]
   },
   {
     "img": "s-google",
@@ -509,7 +517,11 @@
       "wa": "Hi, Apoyo Beta. I'd like you to review my Google profile.",
       "card": "An up-to-date Google profile and a simple way to ask for real reviews, so people nearby find you."
     },
-    "video": "v-google"
+    "video": "v-google",
+    "works": [
+      "auditor-google",
+      "respuestas-resenas"
+    ]
   },
   {
     "img": "s-chatbot",

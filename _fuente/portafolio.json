@@ -1,65 +1,321 @@
 [
   {
+    "id": "barrio-pizza",
     "url": "https://barriopizza.pages.dev/",
-    "img": "port-barrio-pizza",
     "host": "barriopizza.pages.dev",
+    "img": "port-barrio-pizza",
+    "kind": "live",
+    "home": true,
     "es": {
       "sector": "Restaurantes y comida",
       "name": "Barrio Pizza",
       "place": "Alexandria, VA · EE. UU.",
-      "desc": "Pizzería colombiana en el DMV. Menú con precios por tamaño y un carrito que arma el pedido y lo manda por WhatsApp con un toque. En español e inglés.",
-      "tags": ["Menú interactivo", "Pedidos por WhatsApp", "Bilingüe"],
-      "alt": "Página de inicio de Barrio Pizza con la pizza mitad hawaiana y mitad pollo con champiñones"
+      "problem": "Tomar pedidos por chat, uno por uno, quita tiempo de cocina y se presta para confusiones.",
+      "solution": "Menú con precios por tamaño y un carrito que arma el pedido y lo manda por WhatsApp con un toque. En español e inglés.",
+      "tags": [
+        "Menú interactivo",
+        "Pedidos por WhatsApp",
+        "Bilingüe"
+      ],
+      "alt": "Página de inicio de Barrio Pizza con la pizza mitad hawaiana y mitad pollo con champiñones",
+      "wa": "la página de Barrio Pizza"
     },
     "en": {
       "sector": "Restaurants & food",
       "name": "Barrio Pizza",
       "place": "Alexandria, VA · USA",
-      "desc": "A Colombian pizzeria in the DMV. Menu with prices by size and a cart that builds the order and sends it over WhatsApp in one tap. In Spanish and English.",
-      "tags": ["Interactive menu", "WhatsApp orders", "Bilingual"],
-      "alt": "Barrio Pizza home page with a half Hawaiian, half chicken and mushroom pizza"
+      "problem": "Taking orders over chat, one by one, eats into kitchen time and leads to mix-ups.",
+      "solution": "Menu with prices by size and a cart that builds the order and sends it over WhatsApp in one tap. In Spanish and English.",
+      "tags": [
+        "Interactive menu",
+        "WhatsApp orders",
+        "Bilingual"
+      ],
+      "alt": "Barrio Pizza home page with a half Hawaiian, half chicken and mushroom pizza",
+      "wa": "the Barrio Pizza website"
     }
   },
   {
+    "id": "la-casita",
     "url": "https://la-casita-ibague.pages.dev/",
-    "img": "port-la-casita",
     "host": "la-casita-ibague.pages.dev",
+    "img": "port-la-casita",
+    "kind": "live",
+    "home": true,
     "es": {
       "sector": "Turismo y alojamiento",
       "name": "La Casita · Coffee and Landscape",
       "place": "Ibagué, Tolima · Colombia",
-      "desc": "Casa de descanso en una finca. Recorrido por la casa con planos piso por piso, modo día y noche, álbum de fotos, cómo llegar y reserva directa en Airbnb.",
-      "tags": ["Recorrido interactivo", "Planos por piso", "Reservas en Airbnb"],
-      "alt": "Página de La Casita con la fachada blanca de la casa, palmeras y el botón para reservar en Airbnb"
+      "problem": "Quien va a reservar quiere saber cómo es la casa por dentro, y unas fotos sueltas no lo explican.",
+      "solution": "Recorrido por la casa con planos piso por piso, modo día y noche, álbum, ubicación y botón para reservar en Airbnb.",
+      "tags": [
+        "Recorrido interactivo",
+        "Planos por piso",
+        "Reservas en Airbnb"
+      ],
+      "alt": "Página de La Casita con la fachada blanca de la casa, palmeras y el botón para reservar en Airbnb",
+      "wa": "la página de La Casita"
     },
     "en": {
       "sector": "Tourism & lodging",
       "name": "La Casita · Coffee and Landscape",
       "place": "Ibagué, Tolima · Colombia",
-      "desc": "A getaway house on a farm. A walk-through of the house with floor-by-floor plans, day and night mode, a photo album, directions and direct booking on Airbnb.",
-      "tags": ["Interactive tour", "Floor plans", "Airbnb booking"],
-      "alt": "La Casita page showing the white house, palm trees and the Airbnb booking button"
+      "problem": "Guests want to know what the house is like inside, and a few loose photos don't explain it.",
+      "solution": "A walk-through of the house with floor-by-floor plans, day and night mode, a photo album, location and a button to book on Airbnb.",
+      "tags": [
+        "Interactive tour",
+        "Floor plans",
+        "Airbnb booking"
+      ],
+      "alt": "La Casita page showing the white house, palm trees and the Airbnb booking button",
+      "wa": "the La Casita website"
     }
   },
   {
-    "url": "https://bajo-vidrio.pages.dev/",
-    "img": "port-bajo-vidrio",
-    "host": "bajo-vidrio.pages.dev",
+    "id": "memor-art",
+    "url": "https://memor-art.pages.dev/",
+    "host": "memor-art.pages.dev",
+    "img": "port-memor-art",
+    "kind": "live",
+    "home": true,
     "es": {
       "sector": "Arte y productos a mano",
-      "name": "Bajo Vidrio",
-      "place": "Taller en Colombia · ventas en EE. UU.",
-      "desc": "Taller de piezas pintadas a mano en madera y resina. Video del proceso, catálogo de diseños, precios en dólares y un armador de pedidos que termina en WhatsApp.",
-      "tags": ["Catálogo con video", "Precios en dólares", "Pedidos a la medida"],
-      "alt": "Página de Bajo Vidrio con el título «Pintado a mano. Guardado bajo vidrio.» sobre un vertido de resina"
+      "name": "Memor Art",
+      "place": "Taller en Colombia · envíos a EE. UU.",
+      "problem": "En un encargo hecho a mano, al cliente le cuesta imaginar cómo va a quedar su pieza.",
+      "solution": "Pruebas tu foto en una pieza, eliges material y estilo, miras modelos en 3D y pides la cotización. Varias imágenes son de referencia y la página lo avisa.",
+      "tags": [
+        "Prueba con tu foto",
+        "Piezas en 3D",
+        "Cotización"
+      ],
+      "alt": "Página de Memor Art con el título «Hecho a mano, sin afán» y una mesa pintada",
+      "wa": "la página de Memor Art"
     },
     "en": {
       "sector": "Art & handmade goods",
-      "name": "Bajo Vidrio",
-      "place": "Workshop in Colombia · sells to the USA",
-      "desc": "A workshop of hand-painted wood and resin pieces. Process video, design catalog, prices in dollars and an order builder that ends in WhatsApp.",
-      "tags": ["Video catalog", "Prices in USD", "Custom orders"],
-      "alt": "Bajo Vidrio page with the headline “Hand-painted. Kept under glass.” over a resin pour"
+      "name": "Memor Art",
+      "place": "Workshop in Colombia · ships to the USA",
+      "problem": "With a handmade order, it's hard for customers to picture how their piece will turn out.",
+      "solution": "Try your photo on a piece, pick the material and style, look at 3D models and ask for a quote. Several images are for reference, and the site says so.",
+      "tags": [
+        "Try your photo",
+        "3D pieces",
+        "Quotes"
+      ],
+      "alt": "Memor Art page with the Spanish headline “Hecho a mano, sin afán” and a painted table",
+      "wa": "the Memor Art website"
+    }
+  },
+  {
+    "id": "casa-majanos",
+    "url": "https://casamajanos.pages.dev/",
+    "host": "casamajanos.pages.dev",
+    "img": "port-casa-majanos",
+    "kind": "live",
+    "es": {
+      "sector": "Restaurantes y comida",
+      "name": "Casa Majanos",
+      "place": "Washington, D. C. · EE. UU.",
+      "problem": "Una carta larga en papel es difícil de leer, y más si el cliente no habla tu idioma.",
+      "solution": "Carta digital con fotos y precios, en español e inglés. Guardas los platos en «Mi lista» y le muestras la pantalla al mesero.",
+      "tags": [
+        "Carta con fotos",
+        "Mi lista para el mesero",
+        "Bilingüe"
+      ],
+      "alt": "Carta digital de Casa Majanos con el título «Tex-Mex hecho en casa» y fotos de platos",
+      "wa": "la carta digital de Casa Majanos"
+    },
+    "en": {
+      "sector": "Restaurants & food",
+      "name": "Casa Majanos",
+      "place": "Washington, D.C. · USA",
+      "problem": "A long paper menu is hard to read, even more so if the customer doesn't speak your language.",
+      "solution": "Digital menu with photos and prices, in Spanish and English. Save dishes to “My list” and show the screen to your server.",
+      "tags": [
+        "Photo menu",
+        "List for your server",
+        "Bilingual"
+      ],
+      "alt": "Casa Majanos digital menu with a Tex-Mex headline and photos of dishes",
+      "wa": "the Casa Majanos digital menu"
+    }
+  },
+  {
+    "id": "barberia",
+    "url": "https://demo-propuesta-bk7.pages.dev/",
+    "host": "demo-propuesta-bk7.pages.dev",
+    "img": "port-barberia",
+    "kind": "demo",
+    "nofollow": true,
+    "es": {
+      "sector": "Barberías y belleza",
+      "name": "ASLI Barbershop (demo)",
+      "place": "Propuesta · no es la web oficial",
+      "problem": "Contestar mensajes para dar una cita obliga a soltar la máquina en pleno corte.",
+      "solution": "Recorrido por la barbería en el que eliges corte y barbero y pruebas una reserva simulada. En español e inglés.",
+      "tags": [
+        "Recorrido interactivo",
+        "Reserva simulada",
+        "Bilingüe"
+      ],
+      "alt": "Demo de barbería con la lista de cortes y precios sobre el espejo",
+      "wa": "la demo de la barbería"
+    },
+    "en": {
+      "sector": "Barbershops & beauty",
+      "name": "ASLI Barbershop (demo)",
+      "place": "Proposal · not the official website",
+      "problem": "Answering messages to book an appointment means putting the clippers down mid-cut.",
+      "solution": "A walk through the shop where you pick your cut and barber and try a simulated booking. In Spanish and English.",
+      "tags": [
+        "Interactive tour",
+        "Simulated booking",
+        "Bilingual"
+      ],
+      "alt": "Barbershop demo with the list of cuts and prices on the mirror",
+      "wa": "the barbershop demo"
+    }
+  },
+  {
+    "id": "carros-usados",
+    "url": "https://mercadodelusado.pages.dev/",
+    "host": "mercadodelusado.pages.dev",
+    "img": "port-carros-usados",
+    "kind": "demo",
+    "es": {
+      "sector": "Carros usados",
+      "name": "El Mercado de lo Usado (demo)",
+      "place": "Bogotá · Colombia",
+      "problem": "Comprar un carro usado da desconfianza: multas, prendas o un kilometraje que no cuadra.",
+      "solution": "Inventario con filtros y fichas con espacio para RUNT, SIMIT y peritaje, simulador de cuota y WhatsApp. Los carros y precios son de ejemplo.",
+      "tags": [
+        "Inventario con filtros",
+        "Fichas por carro",
+        "Simulador de cuota"
+      ],
+      "alt": "Demo de El Mercado de lo Usado con el buscador de carros y el aviso de borrador de prueba",
+      "wa": "la demo de carros usados"
+    },
+    "en": {
+      "sector": "Used cars",
+      "name": "El Mercado de lo Usado (demo)",
+      "place": "Bogotá · Colombia",
+      "problem": "Buying a used car feels risky: unpaid fines, liens or mileage that doesn't add up.",
+      "solution": "Inventory with filters, a page per car with room for its records and inspection, a payment simulator and WhatsApp. Cars and prices are examples. In Spanish.",
+      "tags": [
+        "Filtered inventory",
+        "Page per car",
+        "Payment simulator"
+      ],
+      "alt": "El Mercado de lo Usado demo with the car search and a test-draft notice",
+      "wa": "the used car demo"
+    }
+  },
+  {
+    "id": "odontologia",
+    "url": "https://apoyobeta-odontologia.pages.dev/",
+    "host": "apoyobeta-odontologia.pages.dev",
+    "img": "port-odontologia",
+    "kind": "tool",
+    "es": {
+      "sector": "Clínicas dentales",
+      "name": "Calculadora de llamadas perdidas",
+      "place": "Hecha por Apoyo Beta",
+      "problem": "En una clínica ocupada, una llamada sin contestar puede ser un paciente que llama a otro lado.",
+      "solution": "Haces la cuenta con tus propios números y pides una revisión gratis de tu perfil de Google. Es una estimación, no una promesa.",
+      "tags": [
+        "Calculadora",
+        "Gratis",
+        "Sin datos de pacientes"
+      ],
+      "alt": "Calculadora de llamadas perdidas para clínicas dentales",
+      "wa": "la calculadora para clínicas dentales"
+    },
+    "en": {
+      "sector": "Dental clinics",
+      "name": "Missed-call calculator",
+      "place": "Built by Apoyo Beta",
+      "problem": "In a busy clinic, an unanswered call can be a patient who calls somewhere else.",
+      "solution": "Run the math with your own numbers and ask for a free review of your Google profile. It's an estimate, not a promise.",
+      "tags": [
+        "Calculator",
+        "Free",
+        "No patient data"
+      ],
+      "alt": "Missed-call calculator for dental clinics",
+      "wa": "the dental clinic calculator"
+    }
+  },
+  {
+    "id": "auditor-google",
+    "url": "https://apoyobeta-auditor.pages.dev/",
+    "host": "apoyobeta-auditor.pages.dev",
+    "img": "port-auditor-google",
+    "kind": "tool",
+    "es": {
+      "sector": "Negocios locales",
+      "name": "Auditor de perfil de Google",
+      "place": "Hecho por Apoyo Beta",
+      "problem": "Tienes perfil en Google, pero no sabes qué le falta ni por dónde empezar.",
+      "solution": "Respondes 10 preguntas en unos 2 minutos y recibes 3 mejoras concretas para hacer tú mismo.",
+      "tags": [
+        "10 preguntas",
+        "Gratis",
+        "Sin tarjeta"
+      ],
+      "alt": "Auditor de perfil de Google de Apoyo Beta con el botón para empezar",
+      "wa": "el auditor de perfil de Google"
+    },
+    "en": {
+      "sector": "Local businesses",
+      "name": "Google profile checker",
+      "place": "Built by Apoyo Beta",
+      "problem": "You have a Google profile, but you don't know what's missing or where to start.",
+      "solution": "Answer 10 questions in about 2 minutes and get 3 concrete improvements you can make yourself.",
+      "tags": [
+        "10 questions",
+        "Free",
+        "No card needed"
+      ],
+      "alt": "Apoyo Beta's Google profile checker with the start button",
+      "wa": "the Google profile checker"
+    }
+  },
+  {
+    "id": "respuestas-resenas",
+    "url": "https://apoyobeta-respuestas.pages.dev/",
+    "host": "apoyobeta-respuestas.pages.dev",
+    "img": "port-respuestas-resenas",
+    "kind": "tool",
+    "es": {
+      "sector": "Negocios locales",
+      "name": "Respuestas a reseñas de Google",
+      "place": "Hecho por Apoyo Beta",
+      "problem": "Las reseñas se quedan sin respuesta porque no hay tiempo o no sabes qué decir.",
+      "solution": "Pegas la reseña, eliges el tono y la IA te da 2 borradores. Tú los revisas antes de publicar.",
+      "tags": [
+        "2 borradores",
+        "Gratis",
+        "Tú decides"
+      ],
+      "alt": "Herramienta para responder reseñas de Google con el campo para pegar la reseña",
+      "wa": "la herramienta para responder reseñas"
+    },
+    "en": {
+      "sector": "Local businesses",
+      "name": "Google review replies",
+      "place": "Built by Apoyo Beta",
+      "problem": "Reviews go unanswered because there's no time or you're not sure what to say.",
+      "solution": "Paste the review, pick a tone and AI gives you 2 drafts. You check them before posting.",
+      "tags": [
+        "2 drafts",
+        "Free",
+        "You decide"
+      ],
+      "alt": "Tool for replying to Google reviews with a box to paste the review",
+      "wa": "the review reply tool"
     }
   }
 ]

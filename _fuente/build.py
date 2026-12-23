@@ -144,6 +144,49 @@ def page_url(lang, p):
     return f"/{p[lang]['slug']}/"
 
 
+def work_card(w, i, lang, strings, full):
+    """Tarjeta de portafolio. Completa: problema, solución, enlace y WhatsApp. En inicio: solo la solución."""
+    t, kind = w[lang], w["kind"]
+    rel = "noopener nofollow" if w.get("nofollow") else "noopener"
+    go = strings[{"live": "port_visit", "demo": "port_demo", "tool": "port_try"}[kind]]
+    link = (f'<a class="more" href="{w["url"]}" target="_blank" rel="{rel}">{go}{ARROW}'
+            f'<span class="sr-only"> {html.escape(t["name"])} ({strings["port_new_tab"]})</span></a>')
+    anchor = f' id="{w["id"]}"' if full else ""
+    out = (f'      <article class="work reveal{["", " d1", " d2"][i % 3]}"{anchor}>'
+           f'<div class="shot"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><b>{w["host"]}</b></span>'
+           f'<img src="/assets/img/{w["img"]}.webp" width="1200" height="750" loading="lazy" decoding="async" alt="{esc(t["alt"])}"></div>'
+           f'<div class="txt"><p class="labels"><span class="sector">{html.escape(t["sector"])}</span>'
+           f'<span class="badge badge--{kind}">{strings["port_b_" + kind]}</span></p>'
+           f'<h3>{html.escape(t["name"])}</h3><p class="place">{html.escape(t["place"])}</p>')
+    if full:
+        wa = quote(strings["port_wa"].replace("{x}", t["wa"]), safe="")
+        out += (f'<p><strong>{strings["port_problem"]}:</strong> {html.escape(t["problem"])}</p>'
+                f'<p><strong>{strings["port_solution"]}:</strong> {html.escape(t["solution"])}</p>')
+        link += (f'<a class="btn btn-wa btn-sm" href="https://wa.me/573227931667?text={wa}" target="_blank" rel="noopener">'
+                 f'{ICONS["ico_wa"]}{strings["port_cta"]}<span class="sr-only">: {html.escape(t["name"])}</span></a>')
+    else:
+        out += f'<p>{html.escape(t["solution"])}</p>'
+    tags = "".join(f"<li>{html.escape(x)}</li>" for x in t["tags"])
+    return out + f'<ul class="tags">{tags}</ul>{link}</div></article>'
+
+
+def works_schema(lang, url):
+    """ItemList de schema.org con los trabajos, marcando los demos como borrador."""
+    items = []
+    for n, w in enumerate(load("portafolio.json"), 1):
+        t = w[lang]
+        item = {"@type": "WebApplication" if w["kind"] == "tool" else "WebSite" if w["kind"] == "live" else "CreativeWork",
+                "name": t["name"], "url": w["url"], "description": t["solution"], "about": t["sector"],
+                "image": f'{SITE}/assets/img/{w["img"]}.webp'}
+        if w["kind"] == "demo":
+            item["creativeWorkStatus"] = "Draft"
+        if w["kind"] == "tool":
+            item.update({"applicationCategory": "BusinessApplication", "operatingSystem": "Web", "isAccessibleForFree": True,
+                         "creator": {"@type": "Organization", "name": "Apoyo Beta", "url": SITE + "/"}})
+        items.append({"@type": "ListItem", "position": n, "item": item})
+    return {"@type": "ItemList", "@id": url + "#lista", "numberOfItems": len(items), "itemListElement": items}
+
+
 def common(lang, strings, services, pages, products, reels):
     v = {k: esc(x) for k, x in strings.items()}
     v.update(ICONS)
@@ -182,19 +225,11 @@ def common(lang, strings, services, pages, products, reels):
             f'<source data-src="/assets/video/{r["v"]}.mp4" type="video/mp4"></video><span class="ai-tag">{strings["ai_tag"]}</span></div>'
             f'<figcaption>{html.escape(r[lang])}</figcaption></figure>')
     v["reels_cards"] = "\n".join(rc)
-    wk = []
-    for i, w in enumerate(load("portafolio.json")):
-        t = w[lang]
-        d = ["", " d1", " d2"][i % 3]
-        tags = "".join(f"<li>{html.escape(x)}</li>" for x in t["tags"])
-        wk.append(
-            f'      <a class="work reveal{d}" href="{w["url"]}" target="_blank" rel="noopener">'
-            f'<div class="shot"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><b>{w["host"]}</b></span>'
-            f'<img src="/assets/img/{w["img"]}.webp" width="1200" height="750" loading="lazy" decoding="async" alt="{esc(t["alt"])}"></div>'
-            f'<div class="txt"><span class="sector">{html.escape(t["sector"])}</span><h3>{html.escape(t["name"])}</h3>'
-            f'<p class="place">{html.escape(t["place"])}</p><p>{html.escape(t["desc"])}</p><ul class="tags">{tags}</ul>'
-            f'<span class="more">{strings["port_visit"]}{ARROW}<span class="sr-only"> ({strings["port_new_tab"]})</span></span></div></a>')
-    v["portfolio_cards"] = "\n".join(wk)
+    works = load("portafolio.json")
+    cards = lambda items, full: "\n".join(work_card(w, i, lang, strings, full) for i, w in enumerate(items))
+    v["portfolio_home"] = cards([w for w in works if w.get("home")], False)
+    v["portfolio_sites"] = cards([w for w in works if w["kind"] != "tool"], True)
+    v["portfolio_tools"] = cards([w for w in works if w["kind"] == "tool"], True)
     return v
 
 
@@ -240,6 +275,12 @@ def build_service(lang, strings, ctx, idx):
     v["s_others"] = "\n".join(
         f'      <a class="other reveal" href="{svc_url(lang, o)}"><span class="ico">{svg(SVC_ICONS[j])}</span><span>{html.escape(o[lang]["name"])}</span>{ARROW}</a>'
         for j, o in enumerate(services) if j != idx)
+    # trabajos del portafolio relacionados con este servicio (clave "works" en servicios.json)
+    rel = [w for w in load("portafolio.json") if w["id"] in s.get("works", [])]
+    v["s_works"] = "" if not rel else (
+        f'    <h2 class="reveal">{strings["svc_works_h"]}</h2>\n    <div class="other-grid works-links">\n' + "\n".join(
+            f'      <a class="other reveal" href="{v["u_portafolio"]}#{w["id"]}"><span>{html.escape(w[lang]["name"])}</span>{ARROW}</a>'
+            for w in rel) + f'\n      <a class="other reveal" href="{v["u_portafolio"]}"><span>{strings["port_all"]}</span>{ARROW}</a>\n    </div>')
     org = {"@type": "ProfessionalService", "name": "Apoyo Beta", "url": SITE + HOME[lang],
            "telephone": "+57 322 793 1667", "email": "contacto@apoyobeta.com"}
     graph = [
@@ -274,6 +315,11 @@ def build_page(lang, strings, ctx, p):
             {"@type": "ListItem", "position": 1, "name": strings["breadcrumb_home"], "item": SITE + HOME[lang]},
             {"@type": "ListItem", "position": 2, "name": t["name"], "item": url}]},
     ]
+    if p["id"] == "portafolio":
+        items = works_schema(lang, url)
+        items["name"] = t["h1"]
+        graph[0].update({"@type": "CollectionPage", "mainEntity": {"@id": items["@id"]}})
+        graph.append(items)
     if p["id"] == "preguntas":
         graph.append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": strings[f"q{i}"], "acceptedAnswer": {"@type": "Answer", "text": strings[f"a{i}"]}}
