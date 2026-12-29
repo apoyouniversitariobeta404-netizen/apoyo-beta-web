@@ -343,7 +343,7 @@
         "Ventas y gastos",
         "Utilidad real"
       ],
-      "alt": "Aplicación Cuadre con ventas, costo, utilidad y valor del inventario de ejemplo",
+      "alt": "Aplicación Cuadre con las ventas y los costos de un día de ejemplo",
       "wa": "la aplicación Cuadre"
     },
     "en": {
@@ -357,7 +357,7 @@
         "Sales & expenses",
         "Real profit"
       ],
-      "alt": "Cuadre app showing sample sales, cost, profit and inventory value",
+      "alt": "Cuadre app showing sales and costs for a sample day",
       "wa": "the Cuadre app"
     }
   },
