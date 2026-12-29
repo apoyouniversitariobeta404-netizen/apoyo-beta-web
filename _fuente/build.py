@@ -175,7 +175,7 @@ def works_schema(lang, url):
     items = []
     for n, w in enumerate(load("portafolio.json"), 1):
         t = w[lang]
-        item = {"@type": "WebApplication" if w["kind"] == "tool" else "WebSite" if w["kind"] == "live" else "CreativeWork",
+        item = {"@type": "WebApplication" if w["kind"] == "tool" or w.get("group") == "app" else "WebSite" if w["kind"] == "live" else "CreativeWork",
                 "name": t["name"], "url": w["url"], "description": t["solution"], "about": t["sector"],
                 "image": f'{SITE}/assets/img/{w["img"]}.webp'}
         if w["kind"] == "demo":
@@ -228,7 +228,8 @@ def common(lang, strings, services, pages, products, reels):
     works = load("portafolio.json")
     cards = lambda items, full: "\n".join(work_card(w, i, lang, strings, full) for i, w in enumerate(items))
     v["portfolio_home"] = cards([w for w in works if w.get("home")], False)
-    v["portfolio_sites"] = cards([w for w in works if w["kind"] != "tool"], True)
+    v["portfolio_sites"] = cards([w for w in works if w["kind"] != "tool" and w.get("group") != "app"], True)
+    v["portfolio_apps"] = cards([w for w in works if w.get("group") == "app"], True)
     v["portfolio_tools"] = cards([w for w in works if w["kind"] == "tool"], True)
     return v
 

@@ -388,7 +388,9 @@
       "memor-art",
       "casa-majanos",
       "barberia",
-      "carros-usados"
+      "carros-usados",
+      "salon-unas",
+      "suite-menu"
     ]
   },
   {
@@ -777,7 +779,12 @@
       "wa": "Hi, Apoyo Beta. I'd like a custom app or extension for my business.",
       "card": "We build custom apps and browser extensions for what you do today in Excel, on paper or by hand."
     },
-    "video": "v-apps"
+    "video": "v-apps",
+    "works": [
+      "dictado-dental",
+      "suite-menu",
+      "cuadre"
+    ]
   },
   {
     "img": "s-cuentas",
@@ -905,7 +912,10 @@
       "wa": "Hi, Apoyo Beta. I'd like to organize my numbers and inventory.",
       "card": "Sales, expenses, inventory and customers in order, so you know what you kept and who to write to again."
     },
-    "video": "v-cuentas"
+    "video": "v-cuentas",
+    "works": [
+      "cuadre"
+    ]
   },
   {
     "img": "s-educacion",

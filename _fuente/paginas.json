@@ -34,18 +34,18 @@
     "es": {
       "slug": "portafolio",
       "name": "Portafolio",
-      "meta_title": "Portafolio de páginas web para emprendedores latinos en USA | Apoyo Beta",
-      "meta_desc": "Portafolio de páginas web, demos y herramientas para emprendedores latinos en USA: restaurantes, turismo, barberías, carros usados y clínicas dentales. Ábrelas y pruébalas.",
-      "h1": "Páginas web para emprendedores latinos, por tipo de negocio",
-      "lead": "Trabajos, demos y herramientas de Apoyo Beta. En cada uno ves el problema, lo que armamos y el enlace para probarlo."
+      "meta_title": "Portafolio: páginas web y apps para emprendedores latinos | Apoyo Beta",
+      "meta_desc": "Páginas web, aplicaciones y demos para emprendedores latinos: restaurantes, uñas, barberías, turismo, carros usados y clínicas dentales. Ábrelas y pruébalas.",
+      "h1": "Páginas web y aplicaciones para emprendedores latinos, por tipo de negocio",
+      "lead": "Trabajos, aplicaciones, demos y herramientas de Apoyo Beta. En cada uno ves el problema, lo que armamos y el enlace para probarlo."
     },
     "en": {
       "slug": "en/portfolio",
       "name": "Portfolio",
-      "meta_title": "Website portfolio for Latino entrepreneurs in the USA | Apoyo Beta",
-      "meta_desc": "Portfolio of websites, demos and tools for Latino entrepreneurs in the USA: restaurants, tourism, barbershops, used cars and dental clinics. Open them and try them.",
-      "h1": "Websites for Latino entrepreneurs, by type of business",
-      "lead": "Work, demos and tools by Apoyo Beta. For each one you see the problem, what we built and the link to try it."
+      "meta_title": "Portfolio: websites and apps for Latino entrepreneurs | Apoyo Beta",
+      "meta_desc": "Websites, apps and demos for Latino entrepreneurs: restaurants, nail salons, barbershops, tourism, used cars and dental clinics. Open them and try them.",
+      "h1": "Websites and apps for Latino entrepreneurs, by type of business",
+      "lead": "Work, apps, demos and tools by Apoyo Beta. For each one you see the problem, what we built and the link to try it."
     }
   },
   {

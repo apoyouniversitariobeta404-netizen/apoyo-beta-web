@@ -143,6 +143,43 @@
     }
   },
   {
+    "id": "salon-unas",
+    "url": "https://luna-nails-demo.pages.dev/es",
+    "host": "luna-nails-demo.pages.dev",
+    "img": "port-salon-unas",
+    "kind": "demo",
+    "home": true,
+    "nofollow": true,
+    "es": {
+      "sector": "Salones de uñas y belleza",
+      "name": "Salón de uñas (demo)",
+      "place": "Salón ficticio · fotos hechas con IA",
+      "problem": "Con las manos ocupadas, responder precios y citas por mensaje interrumpe cada servicio.",
+      "solution": "Servicios con precio y duración, galería, promociones y botón para pedir la cita por WhatsApp o mensaje de texto. En español e inglés.",
+      "tags": [
+        "Citas por WhatsApp",
+        "Precios claros",
+        "Bilingüe"
+      ],
+      "alt": "Demo de un salón de uñas con el botón Reservar y una paleta para elegir color",
+      "wa": "la demo del salón de uñas"
+    },
+    "en": {
+      "sector": "Nail & beauty salons",
+      "name": "Nail salon (demo)",
+      "place": "Fictional salon · photos made with AI",
+      "problem": "With your hands busy, answering messages about prices and appointments interrupts every service.",
+      "solution": "Services with price and duration, a gallery, promotions and a button to request an appointment over WhatsApp or text. In Spanish and English.",
+      "tags": [
+        "WhatsApp appointments",
+        "Clear prices",
+        "Bilingual"
+      ],
+      "alt": "Nail salon demo with a Book button and a palette to pick a color",
+      "wa": "the nail salon demo"
+    }
+  },
+  {
     "id": "barberia",
     "url": "https://demo-propuesta-bk7.pages.dev/",
     "host": "demo-propuesta-bk7.pages.dev",
@@ -211,6 +248,117 @@
       ],
       "alt": "El Mercado de lo Usado demo with the car search and a test-draft notice",
       "wa": "the used car demo"
+    }
+  },
+  {
+    "id": "dictado-dental",
+    "url": "https://dental-voz-demo.happy-building.workers.dev/",
+    "host": "Dictado dental · prototipo",
+    "img": "port-dictado-dental",
+    "kind": "demo",
+    "group": "app",
+    "home": true,
+    "nofollow": true,
+    "es": {
+      "sector": "Clínicas dentales",
+      "name": "Dictado dental por voz",
+      "place": "Prototipo · solo pacientes inventados",
+      "problem": "Con los guantes puestos, anotar cada hallazgo obliga a parar o a dejarlo para después.",
+      "solution": "El odontólogo dicta y la pantalla anota en el odontograma, la historia y el presupuesto. Es un prototipo: no uses datos de pacientes reales.",
+      "tags": [
+        "Dictado por voz",
+        "Odontograma",
+        "Presupuesto"
+      ],
+      "alt": "Prototipo de dictado dental con el odontograma de un paciente inventado y el botón Hablar",
+      "wa": "el dictado dental por voz"
+    },
+    "en": {
+      "sector": "Dental clinics",
+      "name": "Voice dental charting",
+      "place": "Prototype in Spanish · made-up patients only",
+      "problem": "With gloves on, writing down each finding means stopping or leaving it for later.",
+      "solution": "The dentist speaks and the screen fills in the dental chart, the history and the estimate. It's a prototype: don't enter real patient data.",
+      "tags": [
+        "Voice dictation",
+        "Dental chart",
+        "Estimates"
+      ],
+      "alt": "Voice dental charting prototype showing a made-up patient's dental chart and the talk button",
+      "wa": "the voice dental charting app"
+    }
+  },
+  {
+    "id": "suite-menu",
+    "url": "https://suit-menu-demo.pages.dev/",
+    "host": "suit-menu-demo.pages.dev",
+    "img": "port-suite-menu",
+    "kind": "demo",
+    "group": "app",
+    "home": true,
+    "es": {
+      "sector": "Restaurantes y comida",
+      "name": "Suite de menú digital",
+      "place": "Demo · restaurante ficticio",
+      "problem": "Cambiar un precio o avisar que un plato se agotó no debería obligarte a imprimir otra carta.",
+      "solution": "Menú con fotos, filtros, favoritos, extras y lista de pedido, en cuatro idiomas. La misma carta se ve en cinco diseños distintos.",
+      "tags": [
+        "Cinco diseños",
+        "Cuatro idiomas",
+        "Lista de pedido"
+      ],
+      "alt": "Demo de menú digital del restaurante ficticio Brasa & Lima con platos a la brasa",
+      "wa": "la suite de menú digital"
+    },
+    "en": {
+      "sector": "Restaurants & food",
+      "name": "Digital menu suite",
+      "place": "Demo · fictional restaurant",
+      "problem": "Changing a price or marking a dish as sold out shouldn't mean printing another menu.",
+      "solution": "A menu with photos, filters, favorites, extras and an order list, in four languages. The same menu comes in five different designs.",
+      "tags": [
+        "Five designs",
+        "Four languages",
+        "Order list"
+      ],
+      "alt": "Digital menu demo for the fictional restaurant Brasa & Lima with grilled dishes",
+      "wa": "the digital menu suite"
+    }
+  },
+  {
+    "id": "cuadre",
+    "url": "https://cuadre-app-rosy.vercel.app/",
+    "host": "cuadre-app-rosy.vercel.app",
+    "img": "port-cuadre",
+    "kind": "demo",
+    "group": "app",
+    "es": {
+      "sector": "Tiendas y revendedores",
+      "name": "Cuadre",
+      "place": "Aplicación de Apoyo Beta",
+      "problem": "Vendes todo el día, pero en la noche no sabes cuánto te quedó de verdad.",
+      "solution": "Registras productos, ventas y gastos sin lector de código de barras, y ves la utilidad y lo que tienes en inventario.",
+      "tags": [
+        "Inventario",
+        "Ventas y gastos",
+        "Utilidad real"
+      ],
+      "alt": "Aplicación Cuadre con ventas, costo, utilidad y valor del inventario de ejemplo",
+      "wa": "la aplicación Cuadre"
+    },
+    "en": {
+      "sector": "Shops & resellers",
+      "name": "Cuadre",
+      "place": "An Apoyo Beta app, in Spanish",
+      "problem": "You sell all day, but at night you don't know how much you really made.",
+      "solution": "Log products, sales and expenses without a barcode scanner, and see your profit and what you have in stock.",
+      "tags": [
+        "Inventory",
+        "Sales & expenses",
+        "Real profit"
+      ],
+      "alt": "Cuadre app showing sample sales, cost, profit and inventory value",
+      "wa": "the Cuadre app"
     }
   },
   {
